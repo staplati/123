@@ -1,0 +1,880 @@
+{
+  "id": 19,
+  "code": "lesson-19",
+  "level": "intermediate",
+  "title": "打“九九九”",
+  "pinyin": "Da2 \"geo2-geo2-geo2\"",
+  "pages": [225, 237],
+  "teaser": [
+    {
+      "speaker": "",
+      "yue": "“九九九”係緊急救援電話，佢接駁去好多地方嘅。",
+      "pinyin": "“Geo2-geo2-geo2” hei6 gen2geb3 geo3wun4 din6wa2, kêu5 jib3bog3 hêu3 hou2 do1 déi6fong1 gé2.",
+      "mandarin": ""
+    }
+  ],
+  "text": [
+    {
+      "num": 1,
+      "speaker": "",
+      "yue": "挨年近晚，你又初嚟埗到，出街要小心財物呀。",
+      "pinyin": "Ai1nin4-gen6man5, néi5 yeo6 co1 lei4 bou6 dou3, cêd1 gai1 yiu3 xiu2sem1 coi4med6 a3.",
+      "mandarin": "快過年了，你又是剛到這裏，在街上要小心自己的錢包。"
+    },
+    {
+      "num": 2,
+      "speaker": "",
+      "yue": "係呀，聽講香港啲扒手犯案手法都好犀利。",
+      "pinyin": "Hei6 a3, téng1gong2 Hêng1gong2 di1 pa4seo2 fan6on3 seo2fad3 dou1 hou2 sei1léi6.",
+      "mandarin": "對呀，聽說香港的小偷做案手法也很厲害。"
+    },
+    {
+      "num": 3,
+      "speaker": "",
+      "yue": "你如果真係畀人打咗荷包，你就要即刻報警喇。",
+      "pinyin": "Néi5 yu4guo2 zen1hei6 béi2 yen4 da2zo2 ho4bao1, néi5 zeo6 yiu3 jig1heg1 bou3ging2 la3.",
+      "mandarin": "你如果真的給人掏了腰包，你就要馬上報警。"
+    },
+    {
+      "num": 4,
+      "speaker": "",
+      "yue": "係唔係要去警署報警呀？",
+      "pinyin": "Hei6 m4 hei6 yiu3 hêu3 ging2qu2 bou3ging2 a3?",
+      "mandarin": "是不是要到警察局去報警啊？"
+    },
+    {
+      "num": 5,
+      "speaker": "",
+      "yue": "你可以打“九九九”*，講清楚乜嘢事同埋出事地點，大約兩三分鐘，警察就會到㗎喇。",
+      "pinyin": "Néi5 ho2yi5 da2 “geo2-geo2-geo2”, gong2 qing1co2 med1yé6 xi6 tung4mai4 cêd1xi6 déi6dim2, dai6yêg3 lêng5-sam1 fen1zung1, ging2cad3 zeo6 wui5 dou3 ga3la3.",
+      "mandarin": "你可以打“九九九”，講清楚什麼事情和出事地點。大約兩三分鐘，警察就會到。"
+    },
+    {
+      "num": 6,
+      "speaker": "",
+      "yue": "“九九九”係唔係直通去警署㗎？",
+      "pinyin": "“Geo2-geo2-geo2” hei6 m4 hei6 jig6tung1 hêu3 ging2qu5 ga3?",
+      "mandarin": "“九九九”是不是直通警察局的呢？"
+    },
+    {
+      "num": 7,
+      "speaker": "",
+      "yue": "“九九九”係緊急救援電話，佢接駁去好多地方嘅。",
+      "pinyin": "“Geo2-geo2-geo2” hei6 gen2geb3 geo3wun4 din6wa2, kêu5 jib3bog3 hêu3 hou2 do1 déi6fong1 gé2.",
+      "mandarin": "“九九九”是緊急救援電話，它接通很多地方。"
+    },
+    {
+      "num": 8,
+      "speaker": "",
+      "yue": "係喎，如果係交通意外，就要叫埋救傷車嘞。",
+      "pinyin": "Hei6 wo3, yu4guo2 hei6 gao1tung1 yi3ngoi6, zeo6 yiu3 giu3mai4 geo3sêng1cé1 lag3.",
+      "mandarin": "對，對，如果是交通意外，也要通知救護車一起來。"
+    },
+    {
+      "num": 9,
+      "speaker": "",
+      "yue": "好似火燭啦，山泥傾瀉啦，冧樓啦，凡係有人要救，都要出動消防員。",
+      "pinyin": "Hou2qi5 fo2zug1 la1, san1nei4 king1sé3 la1, lem3leo2 la1, fan4hei6 yeo5 yen4 yiu3 geo3, dou1 yiu3 cêd1dung6 xiu1fong4yun4.",
+      "mandarin": "就像火災啦，塌方啦，房子塌啦，凡是要救人的，都要出動消防員。"
+    },
+    {
+      "num": 10,
+      "speaker": "",
+      "yue": "但係，打同樣一個電話，又點樣可以通知到唔同嘅人呢？",
+      "pinyin": "Dan6hei6, da2 tung4yêng6 yed1 go3 din6wa2, yeo6 dim2yêng2 ho2yi5 tung1ji1 dou2 m4 tung4 gé3 yen4 né1?",
+      "mandarin": "但是，打同一個電話，又怎麼能讓不同的人知道呢？"
+    },
+    {
+      "num": 11,
+      "speaker": "",
+      "yue": "接聽“九九九”嘅，其實係一個電話控制中心，佢哋知道發生乜嘢事後，就會即刻將電話轉去最近出事地點嘅警署啦，醫院啦，消防局啦。咁，佢哋第一時間就會派人派車趕去現場。",
+      "pinyin": "Jib6téng1 “geo2-geo2-geo2” gé3, kéi4sed6 hei6 yed1 go3 din6wa2 hung3zei3 zung1sem1, kêu5déi6 ji1dou3 fad3seng1 med1yé6 xi6 heo6, zeo6 wui5 jig1heg1 zêng1 din6wa2 jun2 hêu3 zêu3 ken2 cêd1xi6 déi6dim2 gé3 ging2qu2 la1, yi1yun2 la1, xiu1fong4gug2 la1. Gem2, kêu5déi6 déi6-yed1 xi4gan3 zeo6 wui5 pai3 yen4 pai3 cé1 gon2hêu3 yin6cêng4.",
+      "mandarin": "接聽“九九九”的，其實是一個電話控制中心，他們知道發生的事情後，就會馬上把電話轉到離出事地點最近的警察局、醫院、消防局等等，他們馬上就會派人派車趕去現場。"
+    },
+    {
+      "num": 12,
+      "speaker": "",
+      "yue": "如果有人亂打“九九九”，豈不是會浪費好多人力？",
+      "pinyin": "Yu4guo2 yeo5 yen4 lün6 da2 “geo2-geo2-geo2”, héi2bed1xi6 wui5 long6fei3 hou2 do1 yen4lig6?",
+      "mandarin": "如果有人亂打“九九九”，那不就會浪費很多人力了嗎？"
+    },
+    {
+      "num": 13,
+      "speaker": "",
+      "yue": "係呀。呢個電話講明係要有需要至可以打㗎。所以，如果報假案要坐監同罰款。",
+      "pinyin": "Hei6 a3. Ni1go3 din6wa2 gong2ming4 hei6 yiu3 yeo5 sêu1yiu3 ji3 ho2yi5 da2 ga3. So2yi5, yu4guo2 bou3 ga2on3 yiu3 co5gam1 tung4 fed6fun2.",
+      "mandarin": "對呀，這電話聲明是只能在有需要的時候才可以用。所以，虛報案件是要坐牢和罰款的。"
+    },
+    {
+      "num": 14,
+      "speaker": "",
+      "yue": "如果我要投訴樓上打通宵麻雀係咁嘈，又或者舉報隔離師奶虐待個仔，可唔可以打“九九九”？",
+      "pinyin": "Yu4guo2 ngo5 yiu3 teo4sou3 leo4sêng6 da2 tung1xiu1 ma4zêg2 hei6 gem2 cou4, yeo6 wag6zé2 gêu2bou3 gag3léi4 xi1nai1 yêg6doi6 go3 zei2, ho2 m4 ho2yi5 da2 “geo2-geo2-geo2”?",
+      "mandarin": "如果我要投訴樓上通宵打麻將劈哩啪啦的，又或者舉報隔壁大嫂虐待孩子，可不可以打“九九九”？"
+    },
+    {
+      "num": 15,
+      "speaker": "",
+      "yue": "可以嘅，連大肚婆生仔都可以打“九九九”叫十字車。",
+      "pinyin": "Ho2yi5 gé2, lin4 dai6tou5po2 sang1zei2 dou1 ho2yi5 da2 “geo2-geo2-geo2” giu3 seb6ji6cé1.",
+      "mandarin": "可以呀，連孕婦生孩子都可以打“九九九”叫救護車。"
+    },
+    {
+      "num": 16,
+      "speaker": "",
+      "yue": "咦，乜你太太個樣咁辛苦嘅？係唔係生得喇？",
+      "pinyin": "Yi2, med1 néi5 tai3tai2 go3 yêng2 gem3 sen1fu2 gé2? Hei6 m4 hei6 sang1 deg1 la3?",
+      "mandarin": "唉，怎麼你太太的臉色那麼難看？是不是臨產了？"
+    },
+    {
+      "num": 17,
+      "speaker": "",
+      "yue": "係呀，係呀，快啲打“九九九”啦！",
+      "pinyin": "Hei6 a3, hei6 a3, fai3di1 da2 “geo2-geo2-geo2” la1!",
+      "mandarin": "是啊，是啊，快打“九九九”！"
+    }
+  ],
+  "keyVocab": [
+    {
+      "word": "挨年近晚",
+      "pinyin": "ngai1/ai1nin4-gen6man5",
+      "mandarin": "時近年底",
+      "note": ""
+    },
+    {
+      "word": "扒手",
+      "pinyin": "pa4seo2",
+      "mandarin": "小偷",
+      "note": ""
+    },
+    {
+      "word": "犀利",
+      "pinyin": "sei1léi6",
+      "mandarin": "厲害",
+      "note": ""
+    },
+    {
+      "word": "打荷包",
+      "pinyin": "da2ho4bao1",
+      "mandarin": "掏腰包",
+      "note": ""
+    },
+    {
+      "word": "火燭",
+      "pinyin": "fo2zug1",
+      "mandarin": "火災",
+      "note": ""
+    },
+    {
+      "word": "山泥傾瀉",
+      "pinyin": "san1nei4 king1sé3",
+      "mandarin": "山體滑坡／塌方",
+      "note": ""
+    },
+    {
+      "word": "第一時間",
+      "pinyin": "déi6-yed1 xi4gan3",
+      "mandarin": "（事情發生後）馬上；即時",
+      "note": ""
+    },
+    {
+      "word": "報假案",
+      "pinyin": "bou3 ga2on3",
+      "mandarin": "虛報案件",
+      "note": ""
+    },
+    {
+      "word": "坐監",
+      "pinyin": "co5gam1",
+      "mandarin": "坐牢",
+      "note": ""
+    },
+    {
+      "word": "係咁嘈",
+      "pinyin": "hei6 gem2 cou4",
+      "mandarin": "吵吵鬧鬧的",
+      "note": ""
+    },
+    {
+      "word": "師奶",
+      "pinyin": "xi1nai1",
+      "mandarin": "大嫂；大嬸兒；家庭主婦",
+      "note": ""
+    },
+    {
+      "word": "大肚婆",
+      "pinyin": "dai6tou5po2",
+      "mandarin": "孕婦",
+      "note": ""
+    },
+    {
+      "word": "生仔",
+      "pinyin": "sang1zei2",
+      "mandarin": "生孩子",
+      "note": ""
+    }
+  ],
+  "extraVocab": [
+    {
+      "word": "三隻手",
+      "pinyin": "sam1zég3seo2",
+      "mandarin": "小偷",
+      "examples": []
+    },
+    {
+      "word": "差人 / 差佬",
+      "pinyin": "cai1yen4/cai1lou2",
+      "mandarin": "警察",
+      "examples": []
+    },
+    {
+      "word": "差館",
+      "pinyin": "cai1gun2",
+      "mandarin": "警察局",
+      "examples": []
+    },
+    {
+      "word": "撲滅罪行",
+      "pinyin": "pog3mid6 zêu6heng6",
+      "mandarin": "",
+      "examples": []
+    },
+    {
+      "word": "消防車 / 火燭車",
+      "pinyin": "xiu1fong4cé1/fo2zug1cé1",
+      "mandarin": "",
+      "examples": []
+    },
+    {
+      "word": "消防員",
+      "pinyin": "xiu1fong4yun4",
+      "mandarin": "",
+      "examples": []
+    },
+    {
+      "word": "白車 / 救傷車",
+      "pinyin": "bag6cé1/geo3sêng1cé1",
+      "mandarin": "",
+      "examples": []
+    },
+    {
+      "word": "黑箱車",
+      "pinyin": "heg1sêng1cé1",
+      "mandarin": "運送屍體的車",
+      "examples": []
+    },
+    {
+      "word": "水浸",
+      "pinyin": "sêu2zem3",
+      "mandarin": "水災／水患",
+      "examples": []
+    },
+    {
+      "word": "冧山泥",
+      "pinyin": "lem3 san1nei4",
+      "mandarin": "塌方",
+      "examples": []
+    },
+    {
+      "word": "漏煤氣",
+      "pinyin": "leo6 mui4héi3",
+      "mandarin": "",
+      "examples": []
+    },
+    {
+      "word": "（二）句子",
+      "pinyin": "",
+      "mandarin": "",
+      "examples": [
+        {
+          "yue": "話就話香港嘅治安唔錯。",
+          "pinyin": "Wa6 zeo6 wa6 Hêng1gong2 gé3 ji6on1 m4 co3.",
+          "mandarin": "雖說香港治安不錯。"
+        },
+        {
+          "yue": "但係，唔怕一萬，只怕萬一。",
+          "pinyin": "Dan6hei6, m4 pa3 yed1man6, ji2 pa3 man6yed1.",
+          "mandarin": "但是，不怕一萬，只怕萬一。"
+        },
+        {
+          "yue": "喺人多擠逼嘅地方，要小心自己嘅財物。",
+          "pinyin": "Hei2 yen4 do1 zei1big1 gé3 déi6fong1, yiu3 xiu2sem1 ji6géi2 gé3 coi4med6.",
+          "mandarin": "在特別擁擠的地方，要看好自己的財物。"
+        },
+        {
+          "yue": "遇到扒手，就第一時間打九九九。",
+          "pinyin": "Yu6dou2 pa4seo2, zeo6 déi6-yed1 xi4gan3 da2 geo2-geo2-geo2.",
+          "mandarin": "遇上小偷兒，就儘快撥打九九九。"
+        },
+        {
+          "yue": "錢唔見咗事小，證件唔見咗就大劑嘞。",
+          "pinyin": "Qin2 m4 gin3zo2 xi6 xiu2, jing3gin2 m4 gin3zo2 zeo6 dai6zei1 lag3.",
+          "mandarin": "錢沒了事小，證件沒了可麻煩了。"
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    {
+      "title": "（一）動補助詞：“明”",
+      "explanation": "“明”字在粵語及普通話裏都可以充當動詞補語，如：指明、寫明、注明、標明等等。但，“聽明”在普通話中不用，而粵語可以用來表示“聽明白”，如“我聽得明”；也可以有上述用法。",
+      "examples": [
+        {
+          "yue": "呢個電話，寫明係有緊急事件發生嘅時候至可以用㗎。",
+          "pinyin": "",
+          "mandarin": "這個電話，上面注明要在有緊急事件發生的時候才可以用。"
+        },
+        {
+          "yue": "老闆指明要你去。",
+          "pinyin": "",
+          "mandarin": "老闆指定要你去。"
+        },
+        {
+          "yue": "佢話聽日嚟我聽得明。",
+          "pinyin": "",
+          "mandarin": "我清清楚楚聽他說明天要來。"
+        }
+      ]
+    },
+    {
+      "title": "（二）“係噉”＋動詞",
+      "explanation": "“係噉……”相當於普通話的“一個勁的……”，強調動作的重複或持續。",
+      "examples": [
+        {
+          "yue": "樓上成晚打牌係噉嘈，點瞓得着吖！",
+          "pinyin": "",
+          "mandarin": "樓上整夜打麻將劈哩啪啦的，叫人怎麼睡！"
+        },
+        {
+          "yue": "我哋係噉行，三個字就行到了。",
+          "pinyin": "",
+          "mandarin": "我們不停地走，走了十五分鐘就到了。"
+        }
+      ]
+    },
+    {
+      "title": "（三）“乜咁”＋形容詞＋“嘅”",
+      "explanation": "“乜咁……嘅”表示疑問或驚訝，相當於普通話的“怎麼那麼……”。",
+      "examples": [
+        {
+          "yue": "佢個樣乜咁辛苦嘅，係唔係病咗呀？",
+          "pinyin": "",
+          "mandarin": "她的臉色那麼難看，是不是病了？"
+        },
+        {
+          "yue": "乜咁貴嘅，唔係減價咩？",
+          "pinyin": "",
+          "mandarin": "怎麼那麼貴，不是說減價嗎？"
+        }
+      ]
+    },
+    {
+      "title": "（四）“婆”和“佬”",
+      "explanation": "“婆”和“佬”是加在名詞、形容詞或動賓結構後面的詞尾；“佬”，指成年男子，“婆”，指成年女子，常用於表示職業，如：“巴士佬”、“豬肉佬”、“賣菜婆”等；有時帶貶義或輕蔑的意味，如：“鄉下佬”、“鹹濕佬”；其他例子還有：",
+      "examples": [
+        {
+          "yue": "飛髮佬",
+          "pinyin": "",
+          "mandarin": "理髮師"
+        },
+        {
+          "yue": "泥水佬",
+          "pinyin": "",
+          "mandarin": "建築工人"
+        },
+        {
+          "yue": "鬼佬",
+          "pinyin": "",
+          "mandarin": "老外"
+        },
+        {
+          "yue": "大肚婆",
+          "pinyin": "",
+          "mandarin": "孕婦"
+        },
+        {
+          "yue": "事頭婆",
+          "pinyin": "",
+          "mandarin": "老闆娘"
+        },
+        {
+          "yue": "肥婆",
+          "pinyin": "",
+          "mandarin": "胖女人"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "category": "粵語趣談",
+      "title": "課文註釋：“九九九”",
+      "content": "* 指在香港向警方報案的電話號碼，供市民如發現緊急事故或罪案（如盜竊、傷人、火災等）時致電報案。",
+      "examples": []
+    },
+    {
+      "category": "語音",
+      "title": "（一）語音講解：關於 h 聲母 — 1. h 聲母的發音",
+      "content": "h 聲母是喉音，普通話的 h 部位較前，是舌根音，兩者有輕微的差別。試比較普通話“海（hǎi）”與粵語“孩（hai4）”兩音，普通話的 h，出氣的縫隙較窄，粵語的 h，像呵氣的樣子，發音時舌根放鬆。聲母為 h 的常用字舉例如下：",
+      "examples": [
+        {
+          "yue": "（1）行：行街／行運",
+          "pinyin": "hang4gai1 / hang4wen6",
+          "mandarin": ""
+        },
+        {
+          "yue": "（2）開：開胃／開刀",
+          "pinyin": "hoi1wei6 / hoi1dou1",
+          "mandarin": ""
+        },
+        {
+          "yue": "（3）香：香梘／香蕉",
+          "pinyin": "hêng1gan2 / hêng1jiu1",
+          "mandarin": ""
+        },
+        {
+          "yue": "（4）空：空氣／太空",
+          "pinyin": "hung1héi3 / tai3hung1",
+          "mandarin": ""
+        }
+      ]
+    },
+    {
+      "category": "語音",
+      "title": "（一）語音講解：關於 h 聲母 — 2. 哪些字是 h 聲母的字？",
+      "content": "在粵語中聲母為 h 的字，主要是普通話 x 聲母及 h 聲母的字，而以 x 聲母的字為多：\n蝦 ha1、鞋 hai4、校 hao6、閒 han4、係 hei6、瞎 hed6、喜 héi2、獻 hin3、兄 hing1、巷 hong6、香 hêng1、雄 hung4、孩 hai4、喊 ham3、候 heo6、含 hem4、恆 heng4、好 hou2、何 ho4、漢 hon3、紅 hung4。\n\n要特別注意，下面這幾組字在粵語裏是同音字：\n（1）孩─鞋：女孩 nêu5hai4 — 皮鞋 péi4hai4\n（2）航─降：航海 hong4hoi2 — 投降 teo4hong4\n（3）紅─雄：紅布 hung4bou3 — 英雄 ying1hung4\n（4）函─鹹：公函 gung1ham4 — 鹹味 ham4méi6\n（5）鶴─學：仙鶴 xin1hog6 — 同學 tung4hog6\n\n有少部分字，在普通話不是 x 或 h 聲母，這些字要小心認記：\n在普通話為 k 聲母：開 hoi1、看 hon3、肯 heng2、哭 hug1、康 hong1\n在普通話為 q 聲母：欠 him3、欺 héi1、輕 hing1、去 hêu3、腔 hong1\n在普通話為 j 聲母：酵 hao1\n在普通話為 ch 聲母：吃 hég3",
+      "examples": [
+        {
+          "yue": "女孩 — 皮鞋",
+          "pinyin": "nêu5hai4 — péi4hai4",
+          "mandarin": ""
+        },
+        {
+          "yue": "航海 — 投降",
+          "pinyin": "hong4hoi2 — teo4hong4",
+          "mandarin": ""
+        },
+        {
+          "yue": "紅布 — 英雄",
+          "pinyin": "hung4bou3 — ying1hung4",
+          "mandarin": ""
+        },
+        {
+          "yue": "公函 — 鹹味",
+          "pinyin": "gung1ham4 — ham4méi6",
+          "mandarin": ""
+        },
+        {
+          "yue": "仙鶴 — 同學",
+          "pinyin": "xin1hog6 — tung4hog6",
+          "mandarin": ""
+        },
+        {
+          "yue": "開／看／肯／哭／康（普通話 k 聲母）",
+          "pinyin": "hoi1 / hon3 / heng2 / hug1 / hong1",
+          "mandarin": ""
+        },
+        {
+          "yue": "欠／欺／輕／去／腔（普通話 q 聲母）",
+          "pinyin": "him3 / héi1 / hing1 / hêu3 / hong1",
+          "mandarin": ""
+        },
+        {
+          "yue": "酵（普通話 j 聲母）",
+          "pinyin": "hao1",
+          "mandarin": ""
+        },
+        {
+          "yue": "吃（普通話 ch 聲母）",
+          "pinyin": "hég3",
+          "mandarin": ""
+        }
+      ]
+    },
+    {
+      "category": "語法",
+      "title": "（二）語法講解：量詞小結（粵語與普通話對比）— 1. 詞形不同，但意義的使用範圍大致相同。",
+      "content": "詞形不同，但意義的使用範圍大致相同。",
+      "examples": [
+        {
+          "yue": "（1）一嚿牛肉",
+          "pinyin": "",
+          "mandarin": "一塊牛肉"
+        },
+        {
+          "yue": "（2）一樖樹",
+          "pinyin": "",
+          "mandarin": "一棵樹"
+        },
+        {
+          "yue": "（3）一啖飯",
+          "pinyin": "",
+          "mandarin": "一口飯"
+        }
+      ]
+    },
+    {
+      "category": "語法",
+      "title": "（二）語法講解：量詞小結（粵語與普通話對比）— 2. 詞形相同，但意義不同。",
+      "content": "詞形相同，但意義不同。",
+      "examples": [
+        {
+          "yue": "（1）一執頭髮",
+          "pinyin": "",
+          "mandarin": "一綹頭髮"
+        },
+        {
+          "yue": "（2）一單生意",
+          "pinyin": "",
+          "mandarin": "一筆生意"
+        },
+        {
+          "yue": "（3）一道門",
+          "pinyin": "",
+          "mandarin": "一扇門"
+        }
+      ]
+    },
+    {
+      "category": "語法",
+      "title": "（二）語法講解：量詞小結（粵語與普通話對比）— 3. 詞形、詞義相同，但使用範圍不完全相同。",
+      "content": "詞形、詞義相同，但使用範圍不完全相同。",
+      "examples": [
+        {
+          "yue": "（1）一張蓆／兩張被",
+          "pinyin": "",
+          "mandarin": "一張蓆子／兩條被子／兩床被子"
+        },
+        {
+          "yue": "（2）一隻手錶／你飲開邊隻茶",
+          "pinyin": "",
+          "mandarin": "一隻手錶／你習慣喝哪種茶"
+        },
+        {
+          "yue": "（3）一條香煙／一條棍",
+          "pinyin": "",
+          "mandarin": "一條香煙／一根棍子"
+        }
+      ]
+    },
+    {
+      "category": "語法",
+      "title": "（二）語法講解：量詞小結（粵語與普通話對比）— 4. 粵語有“量＋名”結構，相當於普通話“數＋量＋名”結構。",
+      "content": "粵語有“量＋名”結構，相當於普通話“數＋量＋名”結構。也有：“人稱代詞＋量”結構。",
+      "examples": [
+        {
+          "yue": "（1）條魚幾重？",
+          "pinyin": "",
+          "mandarin": "那條魚多重？"
+        },
+        {
+          "yue": "（2）買份報紙",
+          "pinyin": "",
+          "mandarin": "買一份報紙"
+        },
+        {
+          "yue": "（3）我本唔好，借你本睇睇。",
+          "pinyin": "",
+          "mandarin": "我那本書不好，借你那本（給我）看看。"
+        }
+      ]
+    },
+    {
+      "category": "語法",
+      "title": "（二）語法講解：量詞小結（粵語與普通話對比）— 5. 粵語量詞重疊，表示“每一”。",
+      "content": "粵語量詞重疊，表示“每一”。",
+      "examples": [
+        {
+          "yue": "（1）條條魚都咁大。",
+          "pinyin": "",
+          "mandarin": "每一條魚都那麼大。"
+        },
+        {
+          "yue": "（2）架架車都咁靚。",
+          "pinyin": "",
+          "mandarin": "每一輛車都很漂亮。"
+        },
+        {
+          "yue": "（3）張張枱都擺滿晒嘢。",
+          "pinyin": "",
+          "mandarin": "每一張桌子都放滿了東西。"
+        }
+      ]
+    },
+    {
+      "category": "粵語趣談",
+      "title": "（三）粵語趣談：香港報刊常見罪案及事故名稱",
+      "content": "1. 讓我們熟悉一下香港報刊上常見的罪案名稱。\n械劫、綁票、非禮、打黑工、非法聚賭\n爆竊、藏毒、虐兒、逼良為娼、高空擲物\n爆格、啪丸、虐畜、刑事毀壞、逾期逗留\n受賄、襲警、放貴利、阻差辦公、街頭詐騙\n\n當中的：\n（1）非禮，涵蓋強姦和性騷擾。\n（2）打黑工，指旅遊者無工作許可證而從事有報酬活動。\n（3）放貴利，指高利貸。\n（4）阻差辦公，“差”為“差人”，即警察，指妨礙警察執行公務。\n（5）逾期居留，指居港或旅遊者不按批核日期離港而非法逗留。\n\n2. 社會上常見的事故名稱。\n火燭（火災）、漏煤氣（煤氣洩漏）、爆水管（地下水管爆裂）、水浸街（街道淹沒）、冧山泥（塌方）、車輛翻側（汽車側倒）",
+      "examples": [
+        {
+          "yue": "火燭",
+          "pinyin": "",
+          "mandarin": "火災"
+        },
+        {
+          "yue": "漏煤氣",
+          "pinyin": "",
+          "mandarin": "煤氣洩漏"
+        },
+        {
+          "yue": "爆水管",
+          "pinyin": "",
+          "mandarin": "地下水管爆裂"
+        },
+        {
+          "yue": "水浸街",
+          "pinyin": "",
+          "mandarin": "街道淹沒"
+        },
+        {
+          "yue": "冧山泥",
+          "pinyin": "",
+          "mandarin": "塌方"
+        },
+        {
+          "yue": "車輛翻側",
+          "pinyin": "",
+          "mandarin": "汽車側倒"
+        }
+      ]
+    }
+  ],
+  "functions": [
+    {
+      "function": "懊悔：（1）好後悔……",
+      "items": [
+        {
+          "yue": "我好後悔冇打電話話你知。",
+          "pinyin": "",
+          "mandarin": ""
+        }
+      ]
+    },
+    {
+      "function": "懊悔：（2）早知係咁就……",
+      "items": [
+        {
+          "yue": "早知係咁就唔畀佢啦。",
+          "pinyin": "",
+          "mandarin": ""
+        }
+      ]
+    },
+    {
+      "function": "懊悔：（3）早知問下人",
+      "items": [
+        {
+          "yue": "早知問下人就唔會蕩失路啦。",
+          "pinyin": "",
+          "mandarin": ""
+        }
+      ]
+    },
+    {
+      "function": "懊悔：（4）都係自己衰",
+      "items": [
+        {
+          "yue": "都係自己衰，貪平買埋啲流嘢。",
+          "pinyin": "",
+          "mandarin": ""
+        }
+      ]
+    },
+    {
+      "function": "懊悔：（5）都係我唔好",
+      "items": [
+        {
+          "yue": "都係我唔好，累你遲到添。",
+          "pinyin": "",
+          "mandarin": ""
+        }
+      ]
+    },
+    {
+      "function": "懊悔：（6）我真係懵嘅",
+      "items": [
+        {
+          "yue": "我真係懵嘅，少咗成百文都唔知。",
+          "pinyin": "",
+          "mandarin": ""
+        }
+      ]
+    },
+    {
+      "function": "懊悔：（7）仲估……點知",
+      "items": [
+        {
+          "yue": "我仲估佢晏晝至到，點知佢一早就嚟咗等我。",
+          "pinyin": "",
+          "mandarin": ""
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "sectionTitle": "（一）請選出適當的答案。（√）",
+      "instruction": "請選出適當的答案。（√）",
+      "type": "choice",
+      "items": [
+        {
+          "prompt": "（1）想像",
+          "pinyin": "sêng2sêng6 ( ) | sêng2hêng3 ( ) | hêng2zêng6 ( ) | sêng2zêng6 ( )",
+          "answer": ""
+        },
+        {
+          "prompt": "（2）幸運",
+          "pinyin": "xing6wen6 ( ) | xing6yun6 ( ) | hing6wen6 ( ) | heng6wen6 ( )",
+          "answer": ""
+        },
+        {
+          "prompt": "（3）鄉下",
+          "pinyin": "sêng1ha ( ) | hêng1ha2 ( ) | sêng1sa6 ( ) | hêng1sa6 ( )",
+          "answer": ""
+        },
+        {
+          "prompt": "（4）危險",
+          "pinyin": "wei4xin2 ( ) | wei4hin2 ( ) | wei4him2 ( ) | ngei4him2 ( )",
+          "answer": ""
+        },
+        {
+          "prompt": "（5）威脅",
+          "pinyin": "wai1hib3 ( ) | wéi1hib3 ( ) | wai1hid3 ( ) | wei1xib3 ( )",
+          "answer": ""
+        }
+      ],
+      "dialogues": []
+    },
+    {
+      "sectionTitle": "（二）下列句子中，用粵語拼音寫出的詞語是什麼？請準確讀出，並寫上漢字。",
+      "instruction": "下列句子中，用粵語拼音寫出的詞語是什麼？請準確讀出，並寫上漢字。",
+      "type": "pinyin",
+      "items": [
+        {
+          "prompt": "（1）我哋坐 cêng1heo2 go2 zêng1 toi2，好唔好？",
+          "pinyin": "cêng1heo2 go2 zêng1 toi2",
+          "answer": ""
+        },
+        {
+          "prompt": "（2）佢嘅電話係 yi6-ced1-séi3-bad3-ced1-lug6-yi6-geo2。",
+          "pinyin": "yi6-ced1-séi3-bad3-ced1-lug6-yi6-geo2",
+          "answer": ""
+        },
+        {
+          "prompt": "（3）Dei6yi6xi4 先啦。",
+          "pinyin": "Dei6yi6xi4",
+          "answer": ""
+        },
+        {
+          "prompt": "（4）你哋有冇 yu6xin1 déng6wei2？",
+          "pinyin": "yu6xin1 déng6wei2",
+          "answer": ""
+        },
+        {
+          "prompt": "（5）朝早 zung6 yeo5 yed6teo2，而且 sai1dou3 séi2。",
+          "pinyin": "zung6 yeo5 yed6teo2 / sai1dou3 séi2",
+          "answer": ""
+        }
+      ],
+      "dialogues": []
+    },
+    {
+      "sectionTitle": "（三）請認讀下列粵語拼音，學習這些名稱怎麼讀。",
+      "instruction": "請認讀下列粵語拼音，學習這些名稱怎麼讀。",
+      "type": "pinyin",
+      "items": [
+        {
+          "prompt": "（1）基督教",
+          "pinyin": "Géi1dug1gao3",
+          "answer": ""
+        },
+        {
+          "prompt": "（2）公益金",
+          "pinyin": "Gung1yig1gem1",
+          "answer": ""
+        },
+        {
+          "prompt": "（3）鄉議局",
+          "pinyin": "Hêng1yi5gug2",
+          "answer": ""
+        },
+        {
+          "prompt": "（4）家計會",
+          "pinyin": "Ga1gei3wui2",
+          "answer": ""
+        }
+      ],
+      "dialogues": []
+    },
+    {
+      "sectionTitle": "（四）請回答下列問題。",
+      "instruction": "請回答下列問題。",
+      "type": "qa",
+      "items": [
+        {
+          "prompt": "（1）你有冇試過打“九九九”？",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "（2）“九九九”係接駁去邊度㗎？",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "（3）你有冇遇到過劫案？",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "（4）你有冇遇到過意外？你當時點應付？",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "（5）你去過警署未？你對香港嘅警察印象點樣？",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "（6）消防員嘅職責係乜嘢？",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "（7）你有冇見過消防員執行職務？你覺得佢哋點樣？",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "（8）你知唔知救傷車又叫做乜嘢車？",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "（9）投訴啲乜嘢事可以打“九九九”？",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "（10）仲有係啲乜嘢情形底下，你會打“九九九”？",
+          "pinyin": "",
+          "answer": ""
+        }
+      ],
+      "dialogues": []
+    }
+  ],
+  "yueChars": [],
+  "reading": {
+    "title": "八 短文朗讀",
+    "paragraphs": [
+      {
+        "yue": "年晚嘅時候，通常啲劫案（gib3on3）都會多啲。遇到劫案嘅話，就應該即刻報警。報警可以親身去警署報，亦都可以打“九九九”。“九九九”係緊急救援電話，佢接駁去好多處地方：警署啦，消防局啦，仲有醫院。如果接到“九九九”嘅電話，有關嘅部門就會第一時間派車派人趕去意外現場。平時無論遇到乜嘢意外，譬如：漏煤氣（leo6 mui4héi3）啦，遇到可疑（ho2yi4）人物啦，或者投訴噪音（cou3yem1），甚至老婆生仔，都可以打“九九九”。不過，報假案係要坐監同罰款㗎。",
+        "pinyin": "劫案：gib3on3；漏煤氣：leo6 mui4héi3；可疑：ho2yi4；噪音：cou3yem1",
+        "mandarin": ""
+      }
+    ]
+  },
+  "discussion": []
+}

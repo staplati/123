@@ -1,0 +1,643 @@
+{
+  "id": 13,
+  "code": "lesson-13",
+  "level": "intermediate",
+  "title": "外出旅遊",
+  "pinyin": "Ngoi6 cêd1 lêu5 yeo4",
+  "pages": [153, 163],
+  "teaser": [
+    {
+      "speaker": "",
+      "yue": "呢種團好受歡迎㗎。",
+      "pinyin": "Ni1 zung2 tün4 hou2 seo6 fun1ying4 ga3.",
+      "mandarin": ""
+    },
+    {
+      "speaker": "",
+      "yue": "你哋幾多個人去？",
+      "pinyin": "Néi5déi6 géi2 do1 go3 yen4 hêu3?",
+      "mandarin": ""
+    }
+  ],
+  "text": [
+    {
+      "num": 1,
+      "speaker": "",
+      "yue": "先生想去邊度玩呢？",
+      "pinyin": "Xin1sang1 sêng2 hêu3 bin1dou6 wan2 né1?",
+      "mandarin": "先生想上哪兒去玩？"
+    },
+    {
+      "num": 2,
+      "speaker": "",
+      "yue": "想去桂林。",
+      "pinyin": "Sêng2 hêu3 Guei3lem4.",
+      "mandarin": "想上桂林。"
+    },
+    {
+      "num": 3,
+      "speaker": "",
+      "yue": "我哋旅行社有桂林五日遊同七日遊兩種團。嗱，呢啲單張請你哋睇下。",
+      "pinyin": "Ngo5déi6 lêu5heng4sé3 yeo5 Guei3lem4 ng5yed6yeo4 tung4 ced1yed6yeo4 lêng5 zung2 tün4. Na4, ni1di1 dan1zêng1 céng2 néi5déi6 tei2ha5.",
+      "mandarin": "我們旅行社有桂林的五天和七天團，請你們看一下。"
+    },
+    {
+      "num": 4,
+      "speaker": "",
+      "yue": "都唔係好貴，行程都幾好，去得過吖。",
+      "pinyin": "Dou1 m4 hei6 hou2 guei3, heng4qing4 dou1 géi2 hou2, hêu3 deg1 guo3 a1.",
+      "mandarin": "還不算貴，行程也不錯，合算合算。"
+    },
+    {
+      "num": 5,
+      "speaker": "",
+      "yue": "呢種團好受歡迎㗎。你哋幾多個人去？想參加邊個團？",
+      "pinyin": "Ni1 zung2 tün4 hou2 seo6 fun1ying4 ga3. Néi5déi6 géi2 do1 go3 yen4 hêu3? Sêng2 cam1ga1 bin1go3 tün4?",
+      "mandarin": "這種團很受歡迎呢。你們多少人去？想參加哪個團？"
+    },
+    {
+      "num": 6,
+      "speaker": "",
+      "yue": "我哋六個人，四個大人，兩個細路。啲細路又細又盛，都係報五日遊好嘞。報呢個一月廿九號，年初三嘅啦。",
+      "pinyin": "Ngo5déi6 lug6 go3 yen4, séi3 go3 dai6yen4, lêng5 go3 sei3lou6. Di1 sei3lou6 yeo6 sei3 yeo6 xing6, dou1 hei6 bou3 ng5yed6yeo4 hou2 lag3. Bou3 ni1go3 yed1yud6 ya6geo2 hou6, nin4co1sam1 gé3 la1.",
+      "mandarin": "我們六個人，四個大人，兩個小孩兒。孩子小，事多，還是報五天團好了。就一月二十九號，年初三這個團吧。"
+    },
+    {
+      "num": 7,
+      "speaker": "",
+      "yue": "而家仲有位，不過新年嗰陣，旅遊嘅人多，早啲報名穩陣啲。",
+      "pinyin": "Yi4ga1 zung6 yeo5 wei2, bed1guo3 sen1nin4 go2zen6, lêu5yeo4 gé3 yen4 do1, zou2 di1 bou3méng2 wen2zen6 di1.",
+      "mandarin": "現在還有位子。不過，新年的時候旅遊的人多，早點報名比較保險。"
+    },
+    {
+      "num": 8,
+      "speaker": "",
+      "yue": "小童減收幾多錢？",
+      "pinyin": "Xiu2tung4 gam2 seo1 géi2do1 qin2?",
+      "mandarin": "小孩兒減收多少？"
+    },
+    {
+      "num": 9,
+      "speaker": "",
+      "yue": "減收三百。",
+      "pinyin": "Gam2 seo1 sam1bag3.",
+      "mandarin": "減收三百。"
+    },
+    {
+      "num": 10,
+      "speaker": "",
+      "yue": "你哋呢個收費包咗啲乜嘢嘅呢？",
+      "pinyin": "Néi5déi6 ni1go3 seo1fei3 bao1zo2 di1 med1yé5 gé3 né1?",
+      "mandarin": "費用裏都包括什麼？"
+    },
+    {
+      "num": 11,
+      "speaker": "",
+      "yue": "包交通費，旅遊點嘅入場費，全部食宿，仲有意外保險；不過機場稅同導遊貼士就要另外畀。",
+      "pinyin": "Bao1 gao1tung1fei3, lêu5yeo4dim2 gé3 yeb6cêng4fei3, qun4bou6 xig6sug1, zung6 yeo5 yi3ngoi6 bou2him2; bed1guo3 géi1cêng4sêu3 tung4 dou6yeo4 tib1xi2 zeo6 yiu3 ling6ngoi6 béi2.",
+      "mandarin": "費用包括交通費、門票、住宿、膳食，還有意外保險；不過不包括機場稅和導遊的小費。"
+    },
+    {
+      "num": 12,
+      "speaker": "",
+      "yue": "我哋而家報名啦。",
+      "pinyin": "Ngo5déi6 yi4ga1 bou3méng2 la1.",
+      "mandarin": "我們現在就報名吧。"
+    },
+    {
+      "num": 13,
+      "speaker": "",
+      "yue": "麻煩你哋填一下呢啲資料。",
+      "pinyin": "Ma4fan4 néi5déi6 tin4 yed1 ha5 ni1di1 ji1liu2.",
+      "mandarin": "請你們填一下這些資料。"
+    },
+    {
+      "num": 14,
+      "speaker": "",
+      "yue": "係唔係而家落定啲訂先呀？",
+      "pinyin": "Hei6 m4 hei6 yi4ga1 log6ding6 di1 déng6 xin1 a3?",
+      "mandarin": "是不是現在先付定金？"
+    },
+    {
+      "num": 15,
+      "speaker": "",
+      "yue": "係。出發前二十日，請你哋嚟交埋啲尾數。到時我哋會通知你哋開茶會㗎喇。",
+      "pinyin": "Hei6. Cêd1fad3 qin4 yi6seb6 yed6, céng2 néi5déi6 lei4 gao1mai4 di1 méi5sou3. Dou3xi4 ngo5déi6 wui5 tung1ji1 néi5déi6 hoi1 ca4wui2 ga3la3.",
+      "mandarin": "對。出發前二十天，請你們來把全部費用付清。到時我們會通知你們來開茶會。"
+    }
+  ],
+  "keyVocab": [
+    {
+      "word": "又（……）又盛",
+      "pinyin": "yeo6（……）yeo6 xing6",
+      "mandarin": "又（……）怎麼的",
+      "note": ""
+    },
+    {
+      "word": "穩陣",
+      "pinyin": "wen2zen6",
+      "mandarin": "穩當，保險",
+      "note": ""
+    },
+    {
+      "word": "去得過",
+      "pinyin": "hêu3 deg1 guo3",
+      "mandarin": "值得去",
+      "note": ""
+    },
+    {
+      "word": "細路 / 細路哥",
+      "pinyin": "sei3lou6 / sei3lou2go1",
+      "mandarin": "小孩子",
+      "note": ""
+    },
+    {
+      "word": "點計法？",
+      "pinyin": "dim2 gei3 fad3",
+      "mandarin": "怎麼計算的？",
+      "note": ""
+    },
+    {
+      "word": "嗰陣",
+      "pinyin": "go2zen6",
+      "mandarin": "那時候",
+      "note": ""
+    },
+    {
+      "word": "落定啲訂",
+      "pinyin": "log6 ding6 di1 déng6",
+      "mandarin": "預先付點定金",
+      "note": ""
+    }
+  ],
+  "extraVocab": [
+    {
+      "word": "訂位（訂座）",
+      "pinyin": "déng6wei2",
+      "mandarin": "",
+      "examples": []
+    },
+    {
+      "word": "護照",
+      "pinyin": "wu6jiu3",
+      "mandarin": "",
+      "examples": []
+    },
+    {
+      "word": "簽證",
+      "pinyin": "qim1jing3",
+      "mandarin": "",
+      "examples": []
+    },
+    {
+      "word": "回鄉證",
+      "pinyin": "wui4hêng1jing3",
+      "mandarin": "",
+      "examples": []
+    },
+    {
+      "word": "海關",
+      "pinyin": "hoi2guan1",
+      "mandarin": "",
+      "examples": []
+    },
+    {
+      "word": "打稅",
+      "pinyin": "da2sêu3",
+      "mandarin": "",
+      "examples": []
+    },
+    {
+      "word": "免稅物品",
+      "pinyin": "min5sêu3 med6ben2",
+      "mandarin": "",
+      "examples": []
+    },
+    {
+      "word": "旅行團",
+      "pinyin": "lêu2heng4tün4",
+      "mandarin": "",
+      "examples": []
+    },
+    {
+      "word": "團友",
+      "pinyin": "tün4yeo5",
+      "mandarin": "",
+      "examples": []
+    },
+    {
+      "word": "（二）句子",
+      "pinyin": "",
+      "mandarin": "",
+      "examples": [
+        {
+          "yue": "台灣始終係香港人嘅旅遊熱點。",
+          "pinyin": "Toi4wan1 qi2zung1 hei6 Hêng1gong2yen4 gé3 lêu5yeo4 yid6dim2.",
+          "mandarin": "台灣總是香港人的旅遊熱點。"
+        },
+        {
+          "yue": "旅遊成本低，距離近兼夾航班多。",
+          "pinyin": "Lêu5yeo4 xing4bun2 dei1, kêu5léi4 ken2 gim1gab3 hong4ban1 do1.",
+          "mandarin": "旅遊成本低，距離近而且航班多。"
+        },
+        {
+          "yue": "氣候適意，風景宜人。",
+          "pinyin": "Héi3heo6 xig1yi3, fung1ging2 yi4 yen4.",
+          "mandarin": "氣候適意，風景宜人。"
+        },
+        {
+          "yue": "特色菜唔少，好似“棺材板”咁。",
+          "pinyin": "Deg6xig1 coi3 m4 xiu2, hou2qi5 “gun1coi4ban2” gem2.",
+          "mandarin": "特色菜不少，譬如說“棺材板”。"
+        },
+        {
+          "yue": "唔話你知係乜東東？自己去試下啦。",
+          "pinyin": "M4 wa6 néi5 ji1 hei6 med1dung1dung1? Ji6géi2 hêu3 xi3ha5 la1.",
+          "mandarin": "不告訴你是什麼玩意兒，自己去嚐嚐吧。"
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    {
+      "title": "（一）動詞＋“得過／唔過”",
+      "explanation": "這種格式用於判斷某種行為是否划得來。",
+      "examples": [
+        {
+          "yue": "餐飯咁平，食得過。",
+          "pinyin": "",
+          "mandarin": "這頓飯那麼便宜，挺合算的。"
+        },
+        {
+          "yue": "要坐成三個鐘頭嘅車先至到，去唔過咯。",
+          "pinyin": "",
+          "mandarin": "要坐整整三個鐘頭的車才到，不值得。"
+        }
+      ]
+    },
+    {
+      "title": "（二）“又”＋形容詞＋“又盛”",
+      "explanation": "“又……又盛”是一種形容詞重疊的格式，中嵌的形容詞一般為中性或帶貶義，表示對所述事物的不喜歡以至討厭的態度。“盛”是一種特殊的省略手法，用作延續或加強前一個形容詞的意思。\n中嵌的成分也可以是動詞。",
+      "examples": [
+        {
+          "yue": "啲細路又細又盛，跟住去好麻煩。",
+          "pinyin": "",
+          "mandarin": "孩子小，事多，跟着去很麻煩。"
+        },
+        {
+          "yue": "呢啲提子又酸又盛，唔好食嘅！",
+          "pinyin": "",
+          "mandarin": "這葡萄怪酸的，不好吃！"
+        },
+        {
+          "yue": "你又咳又盛，仲食炸嘢？",
+          "pinyin": "",
+          "mandarin": "你咳嗽得厲害，還吃炸的東西？"
+        }
+      ]
+    },
+    {
+      "title": "（三）時間語句＋“嗰陣”",
+      "explanation": "“……嗰陣”相當於“……的時候／那個時候”。",
+      "examples": [
+        {
+          "yue": "我細個嗰陣。",
+          "pinyin": "",
+          "mandarin": "我小時候。"
+        },
+        {
+          "yue": "我喺北京嗰陣。",
+          "pinyin": "",
+          "mandarin": "我在北京的時候。"
+        }
+      ]
+    },
+    {
+      "title": "（四）動詞＋“定……先”",
+      "explanation": "這個格式常常用來表示“預先做好某件（些）事”。\n“睇定（啲）先”有另一種意思，即“先別急，看看再作打算”。這種用法，“定（啲）”和“先”之間不能插其他詞語。",
+      "examples": [
+        {
+          "yue": "落定啲訂先。",
+          "pinyin": "",
+          "mandarin": "先給些定金。"
+        },
+        {
+          "yue": "下晝要去買嘢，撳定啲錢先。",
+          "pinyin": "",
+          "mandarin": "下午要去買東西，先到提款機那兒取點錢。"
+        },
+        {
+          "yue": "開會前睇定啲文件先。",
+          "pinyin": "",
+          "mandarin": "開會前先看看文件。"
+        },
+        {
+          "yue": "睇定啲先，唔好咁快應承佢住。",
+          "pinyin": "",
+          "mandarin": "先看看，別那麼快答應他。"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "category": "語音",
+      "title": "（一）語音講解：關於 f 聲母",
+      "content": "1. f聲母在普通話、粵語中的發音相同，因此很容易掌握。試讀出下面的句子，請注意：黑體字是f聲母的字。\nFong1 Ming4fei1 hoi1 fai3cé1 béi6 fed6fun2\n方明輝開快車被罰款（黑體字：方、輝、快、罰、款）\n要很自然地讀出f聲母，除了要學會發音之外，還需記住字音。\n\n2. 哪些字是f聲母的字？\n粵語f聲母的字，大部分在普通話中同樣是f聲母，但也有好一部分是普通話h聲母和k聲母的字：\nf ← h：花 fa1、揮 fei1、忽 fed1、荒 fong1、虎 fu2、灰 fui1、歡 fun1\nf ← k：快 fai3、課 fo3、科 fo1、況 fong3、苦 fu2、庫 fu3、款 fun2\n\n要特別注意，下面幾組字在粵語裏是同音字：\n(1) 分—昏　滿分 mun5fen1 — 黃昏 wong4fen1\n(2) 方—荒　方便 fong1bin6 — 荒涼 fong1lêng4\n(3) 放—況　放工 fong3gung1 — 情況 qing4fong3\n(4) 夫—枯　夫人 fu1yen4 — 枯燥 fu1cou3\n(5) 富—庫　富貴 fu3guei3 — 水庫 sêu2fu3\n(6) 貨—課　貨車 fo3cé1 — 課程 fo3qing4\n(7) 歡—寬　歡樂 fun1log6 — 寬大 fun1dai6\n(8) 府—斧—苦　政府 jing3fu2 — 斧頭 fu2teo2 — 痛苦 tung3fu2\n\n有少數幾個字，在普通話不是f聲母或h, k聲母，需小心認記：\n(1) 瓣 fan2　→在普通話為 b 聲母\n(2) 剖 feo2　→在普通話為 p 聲母\n(3) 訓 fen3　勳 fen1　→在普通話為 x 聲母",
+      "examples": [
+        {
+          "yue": "方明輝開快車被罰款",
+          "pinyin": "Fong1 Ming4fei1 hoi1 fai3cé1 béi6 fed6fun2",
+          "mandarin": ""
+        }
+      ]
+    },
+    {
+      "category": "語法",
+      "title": "（二）語法講解：後綴",
+      "content": "1. 名詞後綴：\n置於名詞詞根之後，構成簡單名詞的常見後綴。\n(1) “仔”（多用於表示年紀、體積、規模細小的意思或呢稱）\n① 女仔　小女孩\n② 男仔　小男孩\n③ 雞仔　小雞\n④ 枱仔　小桌子\n⑤ 衫仔　小衣裳\n⑥ 仔仔　呢稱家中小孩\n⑦ 老婆仔　呢稱年青的妻子\n⑧ 哥哥仔　對不相識的年青人的禮貌稱呼\n⑨ 師傅仔　對年青師傅禮貌稱呼\n⑩ 生意仔　小生意\n\n(2) “哥”（無特殊意義）\n① 鼻哥　鼻子\n② 膝頭哥　膝蓋\n③ 細路哥　小孩子\n\n2. 動詞後綴：\n置於形容詞或動詞之後，構成簡單名詞的常見後綴：“法”。\n(1) 形容詞＋“法”\n① 嗰件衫好貴㗎。點貴法？　那件衣服挺貴的。何以見得？（指需要具體說明貴之所貴的道理）\n② 嗰件衫靚。點靚法？\n③ 嗰件衫好抵買。點抵買法？\n\n(2) 動詞＋“法”\n① 呢味菜點食法？　這道菜怎麼吃？（指具體的吃的方式，如：熱吃，冷吃等等）\n② 呢隻酒點飲法？\n③ 呢味餸點整法？",
+      "examples": [
+        {
+          "yue": "嗰件衫好貴㗎。點貴法？",
+          "pinyin": "",
+          "mandarin": "那件衣服挺貴的。何以見得？（指需要具體說明貴之所貴的道理）"
+        },
+        {
+          "yue": "嗰件衫靚。點靚法？",
+          "pinyin": "",
+          "mandarin": ""
+        },
+        {
+          "yue": "嗰件衫好抵買。點抵買法？",
+          "pinyin": "",
+          "mandarin": ""
+        },
+        {
+          "yue": "呢味菜點食法？",
+          "pinyin": "",
+          "mandarin": "這道菜怎麼吃？（指具體的吃的方式，如：熱吃，冷吃等等）"
+        },
+        {
+          "yue": "呢隻酒點飲法？",
+          "pinyin": "",
+          "mandarin": ""
+        },
+        {
+          "yue": "呢味餸點整法？",
+          "pinyin": "",
+          "mandarin": ""
+        }
+      ]
+    },
+    {
+      "category": "粵語趣談",
+      "title": "（三）粵語趣談",
+      "content": "香港人喜歡旅遊，一有長假期，出境的人動不動上百萬。下面介紹幾則旅遊習語。\n1. “飛”，源自英語的 fare，大致上等同於“票”，如：車飛、船飛，但不適用於機票，不能說＊機飛。動詞搭配有：撲飛（到處折騰弄票）、訂飛、退飛。\n2. “趕車尾”，比喻最後一刻趕不上剛剛離去的車子。例：弊在趕車尾，不得已坐下一班（麻煩的是人剛到車就走，只好坐下一班）。\n3. “手信”，在外旅遊買的當地特產作為贈送給親朋戚友的禮物（多為食品類）。例：去澳門梗係買啲牛肉乾、杏仁餅返嚟做手信（去澳門當然買點兒烤牛肉片兒、杏仁餅之類回來當小禮物）。\n4. “一揪二櫳（leng3）”，比喻外出時身旁的人或物太多，行動不便。例：佢仔女多，一揪二櫳噉去邊都唔方便（他小孩兒多，拖兒帶女的上哪兒也不方便）。佢買咗好多嘢，一個人一揪二櫳噉拎（ling1）返嚟（他買了不少東西，自己大包小包地提了回來）。",
+      "examples": [
+        {
+          "yue": "弊在趕車尾，不得已坐下一班。",
+          "pinyin": "",
+          "mandarin": "麻煩的是人剛到車就走，只好坐下一班。"
+        },
+        {
+          "yue": "去澳門梗係買啲牛肉乾、杏仁餅返嚟做手信。",
+          "pinyin": "",
+          "mandarin": "去澳門當然買點兒烤牛肉片兒、杏仁餅之類回來當小禮物。"
+        },
+        {
+          "yue": "佢仔女多，一揪二櫳噉去邊都唔方便。",
+          "pinyin": "",
+          "mandarin": "他小孩兒多，拖兒帶女的上哪兒也不方便。"
+        },
+        {
+          "yue": "佢買咗好多嘢，一個人一揪二櫳噉拎返嚟。",
+          "pinyin": "",
+          "mandarin": "他買了不少東西，自己大包小包地提了回來。"
+        }
+      ]
+    }
+  ],
+  "functions": [
+    {
+      "function": "1. 肯定：(1) 相信",
+      "items": [
+        {
+          "yue": "我相信佢會守信用嘅。",
+          "pinyin": "",
+          "mandarin": ""
+        }
+      ]
+    },
+    {
+      "function": "1. 肯定：(2) 我敢擔保",
+      "items": [
+        {
+          "yue": "我敢擔保呢幅畫唔係仿製品。",
+          "pinyin": "",
+          "mandarin": ""
+        }
+      ]
+    },
+    {
+      "function": "1. 肯定：(3) 肯定",
+      "items": [
+        {
+          "yue": "我肯定佢係今日嚟。",
+          "pinyin": "",
+          "mandarin": ""
+        }
+      ]
+    },
+    {
+      "function": "1. 肯定：(4) 百分之百肯定",
+      "items": [
+        {
+          "yue": "我百分之百肯定仲有飛賣。",
+          "pinyin": "",
+          "mandarin": ""
+        }
+      ]
+    },
+    {
+      "function": "2. 否定：信你（佢）至奇",
+      "items": [
+        {
+          "yue": "佢講嘢有句真嘅，信佢至奇啦。",
+          "pinyin": "",
+          "mandarin": ""
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "sectionTitle": "（一）請選出適當的答案。（√）",
+      "instruction": "請選出適當的答案。（√）",
+      "type": "choice",
+      "items": [
+        {
+          "prompt": "(1) 請問：qing2wen6 ( ) / qing2men6 ( ) / jing2men6 ( ) / jing2wen6 ( )",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "(2) 碼頭：ma5tou4 ( ) / maa5tou4 ( ) / ma5teo4 ( ) / ma5tao4 ( )",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "(3) 佢哋：gêu5déi6 ( ) / gui5déi6 ( ) / kêu5déi6 ( ) / kui5déi6 ( )",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "(4) 公司：gong1xi1 ( ) / gung1xi1 ( ) / gêng1xi1 ( ) / gon1xi1 ( )",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "(5) 睇下：tei2haa5 ( ) / tai2haa5 ( ) / téi2haa5 ( ) / tei2ha5 ( )",
+          "pinyin": "",
+          "answer": ""
+        }
+      ],
+      "dialogues": []
+    },
+    {
+      "sectionTitle": "（二）在下列句子中，用粵語拼音寫出的詞語是什麼？請準確讀出，並寫上漢字。",
+      "instruction": "在下列句子中，用粵語拼音寫出的詞語是什麼？請準確讀出，並寫上漢字。",
+      "type": "pinyin",
+      "items": [
+        {
+          "prompt": "(1) 等 hou2tin1 先至去啦。",
+          "pinyin": "hou2tin1",
+          "answer": ""
+        },
+        {
+          "prompt": "(2) Héi3yun2 離呢度好 yun5。",
+          "pinyin": "Héi3yun2 / yun5",
+          "answer": ""
+        },
+        {
+          "prompt": "(3) 聽日去唔去 pa4san1 呀？",
+          "pinyin": "pa4san1",
+          "answer": ""
+        },
+        {
+          "prompt": "(4) 就食呢個 tou3can1 啦。",
+          "pinyin": "tou3can1",
+          "answer": ""
+        },
+        {
+          "prompt": "(5) 唔該，前面 yeo5 log6。",
+          "pinyin": "yeo5 log6",
+          "answer": ""
+        }
+      ],
+      "dialogues": []
+    },
+    {
+      "sectionTitle": "（三）請認讀下列拼音，學習這些地名怎麼讀。",
+      "instruction": "請認讀下列拼音，學習這些地名怎麼讀。",
+      "type": "pinyin",
+      "items": [
+        {
+          "prompt": "(1) 麥理浩徑",
+          "pinyin": "Meg6léi5hou6 Ging3",
+          "answer": ""
+        },
+        {
+          "prompt": "(2) 黃竹坑",
+          "pinyin": "Wong4zug1hang1",
+          "answer": ""
+        },
+        {
+          "prompt": "(3) 大嶼山",
+          "pinyin": "Dai6yu4 San1",
+          "answer": ""
+        },
+        {
+          "prompt": "(4) 赤柱",
+          "pinyin": "Cég3qu5",
+          "answer": ""
+        },
+        {
+          "prompt": "(5) 西貢",
+          "pinyin": "Sei3gung5",
+          "answer": ""
+        }
+      ],
+      "dialogues": []
+    },
+    {
+      "sectionTitle": "（四）請回答下列問題。",
+      "instruction": "請回答下列問題。",
+      "type": "qa",
+      "items": [
+        {
+          "prompt": "(1) 佢哋想去邊度玩呢？",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "(2) 你哋邊個去過桂林？",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "(3) 去桂林五日夠唔夠玩？",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "(4) 成千八文去桂林玩五日，抵唔抵呀？",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "(5) 佢哋約埋幾多個人去旅行？",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "(6) 而家訂位去桂林仲有冇機？",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "(7) 點解旅行社加咗五百文價？",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "(8) 旅行社一般要求落幾多錢訂㗎？",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "(9) 由香港飛桂林要幾耐㗎？",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "(10) 你最鍾意去邊度旅行？",
+          "pinyin": "",
+          "answer": ""
+        }
+      ],
+      "dialogues": []
+    }
+  ],
+  "yueChars": [],
+  "reading": {
+    "title": "短文朗讀",
+    "paragraphs": [
+      {
+        "yue": "阿新佢哋睇報紙見到有間旅行社有桂林五日團，於是就約埋三個朋友一齊想趁住農曆年假期去嗰度玩下。平時桂林五日遊一個人都要成千八文左右，但係農曆年嗰陣每個人要加五百文，即係加到二千二百九呀文。五個人就要萬幾銀，香港旅行社多，難做，係咁㗎喇。阿新佢哋惟有報名落訂。佢哋搭嗰架係中航（中國國際航空）班機。上晝十一點起飛，十個字就到咗桂林，真係快嘞。",
+        "pinyin": "",
+        "mandarin": ""
+      }
+    ]
+  },
+  "discussion": []
+}

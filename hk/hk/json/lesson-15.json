@@ -1,0 +1,623 @@
+{
+  "id": 15,
+  "code": "lesson-15",
+  "level": "intermediate",
+  "title": "清潔香港",
+  "pinyin": "Qing1 gid3 Hêng1 gong2",
+  "pages": [
+    176,
+    186
+  ],
+  "teaser": [
+    {
+      "speaker": "",
+      "yue": "停車唔熄匙，你梗係嘆啦，世界就好難受。",
+      "pinyin": "Ting4cé1 m4 xig1xi4, néi5 geng2hei6 tan3 la1, sei3gai3 zeo6 hou2 nan4seo6.",
+      "mandarin": ""
+    }
+  ],
+  "text": [
+    {
+      "num": 1,
+      "speaker": "",
+      "yue": "琴晚喺屋企請幾位喺北京嚟嘅朋友食飯。",
+      "pinyin": "Kem4man5 hei2 ug1kéi2 céng2 géi2 wei2 hei2 Beg1ging1 lei4 gé3 peng4yeo5 xig6fan6.",
+      "mandarin": "昨晚在家裏請幾位從北京來的朋友吃飯。"
+    },
+    {
+      "num": 2,
+      "speaker": "",
+      "yue": "大家一便食，一便傾偈。",
+      "pinyin": "Dai6ga1 yed1bin6 xig6, yed1bin6 king1gei2.",
+      "mandarin": "大夥兒一邊吃，一邊聊天。"
+    },
+    {
+      "num": 3,
+      "speaker": "",
+      "yue": "傾傾下，傾到香港嘅環保問題。",
+      "pinyin": "King1king1ha5, king1dou3 Hêng1gong2 gé3 wan4bou2 men6tei4.",
+      "mandarin": "說着說着就說到香港的環保問題。"
+    },
+    {
+      "num": 4,
+      "speaker": "",
+      "yue": "街道呢，的而且確冇以前咁污糟。",
+      "pinyin": "Gai1dou6 né1, dig1yi4cé2kog3 mou5 yi5qin4 gem3 wu1zou1.",
+      "mandarin": "街道呢，的確沒有以前那麼髒了。"
+    },
+    {
+      "num": 5,
+      "speaker": "",
+      "yue": "但係空氣污染就扣晒分嘞。",
+      "pinyin": "Dan6hei6 hung1héi3 wu1yim5 zeo6 keo3 sai3 fen1 lag3.",
+      "mandarin": "可是空氣污染就扣了不少分了。"
+    },
+    {
+      "num": 6,
+      "speaker": "",
+      "yue": "咁啱得咁蹺，電視播放緊政府嘅宣傳片：",
+      "pinyin": "Gem3 ngam1 deg1 gem3 kiu2, din6xi6 bo3fong3gen2 jing3fu2 gé3 xun1qun4pin2:",
+      "mandarin": "恰巧這時候電視在播放政府的宣傳片："
+    },
+    {
+      "num": 7,
+      "speaker": "",
+      "yue": "“停車唔熄匙，你梗係嘆啦，世界就好難受”。",
+      "pinyin": "“Ting4cé1 m4 xig1xi4, néi5 geng2hei6 tan3 la1, sei3gai3 zeo6 hou2 nan4seo6”.",
+      "mandarin": "“停車不熄火，你當然挺愜意的，可別人就難受極了”。"
+    },
+    {
+      "num": 8,
+      "speaker": "",
+      "yue": "咁即係叫大家自覺啲，要意識到汽車廢氣高排放嘅嚴重性。",
+      "pinyin": "Gem2 jig1hei6 giu3 dai6ga1 ji6gog3 di1, yiu3 yi3xig1 dou3 héi3cé1 fei3héi3 gou1 pai4fong3 gé3 yim4zung6xing3.",
+      "mandarin": "這正是叫大家自覺點兒，要意識到汽車廢氣高排放的嚴重性。"
+    },
+    {
+      "num": 9,
+      "speaker": "",
+      "yue": "唔信，去港島嘅銅鑼灣或者九龍嘅旺角打個呤。",
+      "pinyin": "M4 sên3, hêu3 Gong2dou2 gé3 Tung4lo4wan4 wag6je2 Geo2lung4 gé3 Wong4gog3 da2 go3 lang1.",
+      "mandarin": "不信你不妨去港島的銅鑼灣或者九龍的旺角走走。"
+    },
+    {
+      "num": 10,
+      "speaker": "",
+      "yue": "唔係話政府冇諗計，冇做嘢，",
+      "pinyin": "M4 hei6 wa6 jing3fu2 mou5 nem2gei2, mou5 zou6yé5,",
+      "mandarin": "不是說政府沒有想辦法，沒有採取行動，"
+    },
+    {
+      "num": 11,
+      "speaker": "",
+      "yue": "但係硬係慢三拍。",
+      "pinyin": "dan6hei6 ngang2hei6 man6 sam1pag3.",
+      "mandarin": "可是總是慢半拍。"
+    },
+    {
+      "num": 12,
+      "speaker": "",
+      "yue": "除咗減廢，就係垃圾問題。",
+      "pinyin": "Cêu4zo2 gam2fei3, zeo6hei6 lab6sab3 men6tei4.",
+      "mandarin": "除了減廢，還有垃圾問題。"
+    },
+    {
+      "num": 13,
+      "speaker": "",
+      "yue": "係垃圾徵費呢，堆填呢定係焚化呢，",
+      "pinyin": "Hei6 lab6sab3 jing1fei3 né1, dêu1tin4 né1 ding6hei6 fen4fa1 né1,",
+      "mandarin": "是垃圾徵費呢，堆埋呢還是焚燒呢，"
+    },
+    {
+      "num": 14,
+      "speaker": "",
+      "yue": "呢個問題唔拖得，唔妥善解決對民生嘅影響好大。",
+      "pinyin": "ni1go3 men6tei4 m4 to1deg1, m4 to5xin6 gai2küd3 dêu3 men4seng1 gé3 ying2hêng2 hou2 dai6.",
+      "mandarin": "這個問題不能拖，不妥善解決對民生的影響很大。"
+    },
+    {
+      "num": 15,
+      "speaker": "",
+      "yue": "清潔香港，香港清潔，絕對唔係一句口號。",
+      "pinyin": "Qing1gid3 Hêng1gong2, Hêng1gong2 qing1gid3, jud6dêu3 m4 hei6 yed1 gêu3 heo2hou6.",
+      "mandarin": "清潔香港，香港清潔，可不是一句口號而已。"
+    }
+  ],
+  "keyVocab": [
+    {
+      "word": "一便……一便",
+      "pinyin": "yed1bin6……yed1bin6",
+      "mandarin": "一邊……一邊",
+      "note": ""
+    },
+    {
+      "word": "傾（偈）",
+      "pinyin": "king1 (gei2)",
+      "mandarin": "聊天",
+      "note": ""
+    },
+    {
+      "word": "的而且確",
+      "pinyin": "dig1yi4cé2kog3",
+      "mandarin": "的的確確",
+      "note": ""
+    },
+    {
+      "word": "污糟",
+      "pinyin": "wu1zou1",
+      "mandarin": "髒",
+      "note": ""
+    },
+    {
+      "word": "咁啱得咁蹺",
+      "pinyin": "gem3 ngam1 deg1 gem3 kiu2",
+      "mandarin": "恰巧這時候",
+      "note": ""
+    },
+    {
+      "word": "打個呤",
+      "pinyin": "da2 go3 lang1",
+      "mandarin": "外面走走；溜達溜達",
+      "note": ""
+    },
+    {
+      "word": "諗計",
+      "pinyin": "nem2gei2",
+      "mandarin": "想辦法",
+      "note": ""
+    },
+    {
+      "word": "垃圾",
+      "pinyin": "lab6sab3",
+      "mandarin": "垃圾",
+      "note": ""
+    }
+  ],
+  "extraVocab": [
+    {
+      "word": "垃圾箱",
+      "pinyin": "lab6sab3sêng1",
+      "mandarin": "垃圾箱",
+      "examples": []
+    },
+    {
+      "word": "垃圾蟲",
+      "pinyin": "lab6sab3cung4",
+      "mandarin": "貶稱亂扔垃圾的人",
+      "examples": []
+    },
+    {
+      "word": "亂揼垃圾",
+      "pinyin": "lün6 dem2 lab6sab3",
+      "mandarin": "亂扔垃圾",
+      "examples": []
+    },
+    {
+      "word": "處理廚餘",
+      "pinyin": "qu2léi5 qu4yu4",
+      "mandarin": "處理廚餘垃圾",
+      "examples": []
+    },
+    {
+      "word": "膠袋徵費",
+      "pinyin": "gao1doi2 jing1fei3",
+      "mandarin": "塑料袋費用自付",
+      "examples": []
+    },
+    {
+      "word": "黑煙車",
+      "pinyin": "heg1yin1cé1",
+      "mandarin": "排放有色污染物的車輛",
+      "examples": []
+    },
+    {
+      "word": "白煙車",
+      "pinyin": "bag6yin1cé1",
+      "mandarin": "排放無色污染物的車輛",
+      "examples": []
+    },
+    {
+      "word": "（二）句子",
+      "pinyin": "",
+      "mandarin": "",
+      "examples": [
+        {
+          "yue": "亂拋垃圾，人見人憎。",
+          "pinyin": "Lün6 pao1 lab6sab3, yen4 gin3 yen4 zeng1.",
+          "mandarin": "亂扔垃圾，誰都討厭。"
+        },
+        {
+          "yue": "清潔香港，人見人愛。",
+          "pinyin": "Qing1gid3 Hêng1gong2, yen4 gin3 yen4 oi3.",
+          "mandarin": "清潔香港，誰都歡迎。"
+        },
+        {
+          "yue": "垃圾分類，停車熄匙，人見人讚。",
+          "pinyin": "Lab6sab3 fen1lêu6, ting4cé1 xig1xi4, yen4 gin3 yen4 zan3.",
+          "mandarin": "垃圾分類，停車就關掉引擎，誰都稱讚。"
+        },
+        {
+          "yue": "要有公民意識，唔好做垃圾蟲。",
+          "pinyin": "Yiu3 yeo5 gung1men4 yi3xig1, m4 hou2 zou6 lab6sab3cung4.",
+          "mandarin": "別當反面人士，而要當清潔大使。"
+        },
+        {
+          "yue": "千祈唔好顧住自己嘆，而唔理世界難受呀。",
+          "pinyin": "Qin1kéi4 m4 hou2 gu3ju6 ji6géi2 tan3, yi4 m4 léi5 sei3gai3 nan4seo6 a3.",
+          "mandarin": "千萬別只顧自己舒適，而讓世界難受呀。"
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    {
+      "title": "（一）動詞重疊：“傾傾 / 傾傾下”",
+      "explanation": "單音節動詞重疊，一般表示時間的短暫，如“傾（一）傾”即“談（一）談”，有時也有“嘗試”的意味。\n單音節動詞 +“下”，則表示動作正在進行，如“傾傾下”就是“談着談着”或“正談着”。",
+      "examples": [
+        {
+          "yue": "（1）我去睇睇，好快就返嚟。",
+          "pinyin": "",
+          "mandarin": "我去看看，很快就回來。"
+        },
+        {
+          "yue": "（2）等我同佢傾一傾先，睇下得唔得。",
+          "pinyin": "",
+          "mandarin": "讓我先跟他談談，看看行不行。"
+        },
+        {
+          "yue": "（1）行行下行到北角碼頭都唔知。",
+          "pinyin": "",
+          "mandarin": "走着走着到了北角碼頭都不知道。"
+        },
+        {
+          "yue": "（2）我食食下飯佢打電話嚟畀我。",
+          "pinyin": "",
+          "mandarin": "我正吃飯的時候他給我來電話。"
+        }
+      ]
+    },
+    {
+      "title": "（二）“冇咁” + 形容詞",
+      "explanation": "“冇咁……”相當於普通話的“沒那麼……”，表示程度的相對弱化。如，“冇咁肥”、“冇咁平”、“冇咁近”、“冇咁好食”……。其他例子還有：",
+      "examples": [
+        {
+          "yue": "（1）呢度冇以前咁污糟嘞。",
+          "pinyin": "",
+          "mandarin": "這裏沒以前那麼髒了。"
+        },
+        {
+          "yue": "（2）呢排冇咁忙。",
+          "pinyin": "",
+          "mandarin": "這陣子沒那麼忙。"
+        }
+      ]
+    },
+    {
+      "title": "（三）形同義異：“傾”；“嘆”",
+      "explanation": "粵語詞彙體系中，有些詞素，字形屬方言字，在普通話中沒有，如“咁”、“佢”等；而有些字，在普通話中雖有相應的形態，如：“傾”和“嘆”，但彼此在語義上用法卻有別。\n1. “傾”字於普通話和粵語裏意思完全不同。在現代漢語中，“傾”有多種意義，但沒有一個跟粵語的“傾”相符，在語言運用中容易誤導使用者。粵語的“傾”或“傾偈”僅指“交談”。\n2. “嘆”字在普通話裏的基本義是“心裏感到不痛快而呼出長氣，發出聲音”，如：嘆了一口氣。粵語除了也有此用法之外，還有另一與此毫無關聯的常用義，泛指“享受”。注意如下搭配：",
+      "examples": [
+        {
+          "yue": "佢兩個傾咗好耐。",
+          "pinyin": "",
+          "mandarin": "他們倆談了很久。"
+        },
+        {
+          "yue": "嘆茶",
+          "pinyin": "",
+          "mandarin": "細細品茗"
+        },
+        {
+          "yue": "嘆報紙",
+          "pinyin": "",
+          "mandarin": "細心閱讀報刊，從中取樂"
+        },
+        {
+          "yue": "嘆冷氣",
+          "pinyin": "",
+          "mandarin": "屋外很熱，屋裏由於開了空調而感覺舒適自在"
+        },
+        {
+          "yue": "嘆世界",
+          "pinyin": "",
+          "mandarin": "享受生活"
+        }
+      ]
+    },
+    {
+      "title": "（四）“啲”的兩種用法",
+      "explanation": "1. “啲” + 名詞，“啲”表示複數，相當於“這些”或“那些”，放在句首，表示確定指稱（在普通話中指示詞可省略）。\n2. 形容詞 +“啲”，表示程度稍有加深。",
+      "examples": [
+        {
+          "yue": "（1）啲宣傳都幾有效。",
+          "pinyin": "",
+          "mandarin": "那些宣傳都挺有效。"
+        },
+        {
+          "yue": "（2）啲人去晒街。",
+          "pinyin": "",
+          "mandarin": "（這裏的）人都出去了。"
+        },
+        {
+          "yue": "呢隻提子甜啲。（參看第二課）",
+          "pinyin": "",
+          "mandarin": "這種葡萄比較甜。"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "category": "語音",
+      "title": "（一）語音講解：關於 ou 韻母",
+      "content": "1. ou 韻母的發音：\nou 韻母在普通話和粵語中的發音都相同，因此很容易掌握。試讀出下面的句子，請注意其中黑體字是 ou 韻母的字。\nSou1 lou5xi1 hei2 dou6 dou1 zou6 deg1 m4 hou2.\n蘇老師喺度都做得唔好。\n要很自然地讀出 ou 韻母，除了要學會發音之外，還需記住字音。\n\n2. 哪些字是 ou 韻母的字？\n粵語 ou 韻母的字，主要是普通話 ao, u 兩韻的字：\nao：報 bou3、抱 pou5、毛 mou4、道 dou6、滔 tou1、老 lou5、操 cou1、好 hou2\nu：捕 bou2、普 pou2、武 mou5、度 dou6、奴 nou4、路 lou6、租 zou1、蘇 sou1\n\n要特別注意，下面這幾組字在粵語裏是同音字：\n(1) 保—補  保護 bou2wu6 — 補養 bou2yêng5\n(2) 冒—慕  冒充 mou6cung1 — 羨慕 xin6mou6\n(3) 道—度  道理 dou6léi5 — 溫度 wen1dou6\n(4) 早—祖  早晨 zou2sen4 — 祖先 zou2xin1\n(5) 操—粗  操心 cou1sem1 — 粗口 cou1heo2\n\n有少數 ou 韻字較特別，它們並不是來自普通話 ao, u 韻母的，這些字要特別小心認記：\n措 cou3  做 zou6 →在普通話為 uo 韻。\n模 mou4 →在普通話為 o 韻。\n都（都是）dou1 →在普通話為 ou 韻。",
+      "examples": [
+        {
+          "yue": "蘇老師喺度都做得唔好。",
+          "pinyin": "Sou1 lou5xi1 hei2 dou6 dou1 zou6 deg1 m4 hou2.",
+          "mandarin": ""
+        }
+      ]
+    },
+    {
+      "category": "語法",
+      "title": "（二）語法講解：數量副詞“多”和“少”在動詞後面的用法",
+      "content": "在粵語裏，“多”，“少”常放在動詞的後面，其句式是：動詞 + 多（少）+ 賓語。",
+      "examples": [
+        {
+          "yue": "（1）食多碗飯",
+          "pinyin": "",
+          "mandarin": "多吃一碗飯"
+        },
+        {
+          "yue": "（2）飲多杯酒",
+          "pinyin": "",
+          "mandarin": "多飲一杯酒"
+        },
+        {
+          "yue": "（3）着少件衫",
+          "pinyin": "",
+          "mandarin": "少穿一件衣服"
+        },
+        {
+          "yue": "（4）買少本書",
+          "pinyin": "",
+          "mandarin": "少買一本書"
+        },
+        {
+          "yue": "（5）找多咗兩文",
+          "pinyin": "",
+          "mandarin": "多找了兩塊錢"
+        },
+        {
+          "yue": "（6）找少咗兩文",
+          "pinyin": "",
+          "mandarin": "少找了兩塊錢"
+        }
+      ]
+    },
+    {
+      "category": "粵語趣談",
+      "title": "（三）粵語趣談",
+      "content": "1. 粵語生動活潑，坊間有不少含詼諧乃至厭惡義的人稱後綴：\n(1) 蟲：垃圾蟲（亂扔垃圾的人）；鼻涕蟲（老拖着鼻涕的小孩）。\n(2) 貓：病貓（病包兒）；醉貓（醉鬼）。\n(3) 鬼：孤寒鬼（吝嗇鬼）；哇鬼（調皮鬼）。\n(4) 鏟：煙鏟（煙癮很重的人）；奸鏟（心術不正的人）。\n(5) 精：大話精（愛撒謊的人）；狐狸精（勾引別人丈夫的女性）。\n2. 最常見的人稱前綴是“老”：\n(1) 老頂，“頂”即頂頭上司。\n(2) 老番，“番”即外來者，指外國人。\n(3) 老死，“死”即死黨，指非常要好的朋友。\n(4) 老記，“記”即記者。",
+      "examples": []
+    }
+  ],
+  "functions": [
+    {
+      "function": "喜愛 — (1) 好 / 幾鍾意",
+      "items": [
+        {
+          "yue": "我好鍾意食韓國菜。",
+          "pinyin": "",
+          "mandarin": ""
+        }
+      ]
+    },
+    {
+      "function": "喜愛 — (2) 好 / 幾喜歡",
+      "items": [
+        {
+          "yue": "放假我都幾喜歡帶佢哋去沙灘玩㗎。",
+          "pinyin": "",
+          "mandarin": ""
+        }
+      ]
+    },
+    {
+      "function": "喜愛 — (3) ……真係冇得彈",
+      "items": [
+        {
+          "yue": "如果日日都可以去游水就真係冇得彈喇。",
+          "pinyin": "",
+          "mandarin": ""
+        }
+      ]
+    },
+    {
+      "function": "喜愛 — (4) ……好好",
+      "items": [
+        {
+          "yue": "呢個位好好，又光猛，又通氣。",
+          "pinyin": "",
+          "mandarin": ""
+        }
+      ]
+    },
+    {
+      "function": "喜愛 — (5) ……好開心",
+      "items": [
+        {
+          "yue": "同你一齊玩好開心，我哋幾時再玩過？",
+          "pinyin": "",
+          "mandarin": ""
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "sectionTitle": "（一）請選出適當的答案。(√)",
+      "instruction": "請選出適當的答案。(√)",
+      "type": "choice",
+      "items": [
+        {
+          "prompt": "（1）粗暴：cou1bao6 (  )  cao1bou6 (  )  cou1bou6 (  )  cao1bao6 (  )",
+          "pinyin": "cou1bao6 / cao1bou6 / cou1bou6 / cao1bao6",
+          "answer": ""
+        },
+        {
+          "prompt": "（2）報告：bao3gou3 (  )  bou3gou3 (  )  bao3gao3 (  )  bou3gao3 (  )",
+          "pinyin": "bao3gou3 / bou3gou3 / bao3gao3 / bou3gao3",
+          "answer": ""
+        },
+        {
+          "prompt": "（3）告訴：gao3su3 (  )  gao3sou3 (  )  gou3su3 (  )  gou3sou3 (  )",
+          "pinyin": "gao3su3 / gao3sou3 / gou3su3 / gou3sou3",
+          "answer": ""
+        },
+        {
+          "prompt": "（4）搞好：gao2hao2 (  )  gao2hou2 (  )  gou2hou2 (  )  gou2hao2 (  )",
+          "pinyin": "gao2hao2 / gao2hou2 / gou2hou2 / gou2hao2",
+          "answer": ""
+        },
+        {
+          "prompt": "（5）租務：zu1mou6 (  )  zu1mu6 (  )  zou1mou6 (  )  zou1mu6 (  )",
+          "pinyin": "zu1mou6 / zu1mu6 / zou1mou6 / zou1mu6",
+          "answer": ""
+        }
+      ],
+      "dialogues": []
+    },
+    {
+      "sectionTitle": "（二）下列句子中，用粵語拼音寫出的詞語是什麼？請準確讀出，並寫上漢字。",
+      "instruction": "下列句子中，用粵語拼音寫出的詞語是什麼？請準確讀出，並寫上漢字。",
+      "type": "pinyin",
+      "items": [
+        {
+          "prompt": "（1）我要去 gem6géi1 lo2qin2。",
+          "pinyin": "gem6géi1 lo2qin2",
+          "answer": ""
+        },
+        {
+          "prompt": "（2）呢度 lang5héi3 好凍，我同你 diu6 go3 wei2。",
+          "pinyin": "lang5héi3 / diu6 go3 wei2",
+          "answer": ""
+        },
+        {
+          "prompt": "（3）我哋 zung5gung6 ng5 wei2。",
+          "pinyin": "zung5gung6 ng5 wei2",
+          "answer": ""
+        },
+        {
+          "prompt": "（4）喺 din6wa2ting4 嗰度 deng2 啦。",
+          "pinyin": "din6wa2ting4 / deng2",
+          "answer": ""
+        },
+        {
+          "prompt": "（5）我係 Zeo1 先生嘅 ging1léi5 人。",
+          "pinyin": "Zeo1 / ging1léi5",
+          "answer": ""
+        }
+      ],
+      "dialogues": []
+    },
+    {
+      "sectionTitle": "（三）請認讀下列粵語拼音，學習幾個新詞語。",
+      "instruction": "請認讀下列粵語拼音，學習幾個新詞語。",
+      "type": "pinyin",
+      "items": [
+        {
+          "prompt": "（1）猴急 — 性急",
+          "pinyin": "heo4geb1",
+          "answer": ""
+        },
+        {
+          "prompt": "（2）鹹濕 — 下流、淫穢的",
+          "pinyin": "ham4seb1",
+          "answer": ""
+        },
+        {
+          "prompt": "（3）谷氣 — 憋氣",
+          "pinyin": "gug1héi3",
+          "answer": ""
+        },
+        {
+          "prompt": "（4）光脫脫 — 光禿禿、赤裸的",
+          "pinyin": "guong1tüd1tüd1",
+          "answer": ""
+        }
+      ],
+      "dialogues": []
+    },
+    {
+      "sectionTitle": "（四）請回答下列問題。",
+      "instruction": "請回答下列問題。",
+      "type": "qa",
+      "items": [
+        {
+          "prompt": "（1）琴晚喺屋企請邊啲朋友食飯？",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "（2）琴晚喺邊度請你啲朋友食飯？",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "（3）你哋傾啲乜嘢？",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "（4）你哋傾偈嗰陣，電視播緊乜嘢？",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "（5）點解停車最好熄匙呢？",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "（6）你覺得香港邊區空氣污染最嚴重？",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "（7）你認為減廢嘅源頭喺邊？",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "（8）你屋企有冇實行垃圾分類？",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "（9）減廢、堆填、焚化，你贊成邊樣？",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "（10）你認為應該點樣對付垃圾蟲？",
+          "pinyin": "",
+          "answer": ""
+        }
+      ],
+      "dialogues": []
+    }
+  ],
+  "yueChars": [],
+  "reading": {
+    "title": "",
+    "paragraphs": [
+      {
+        "yue": "香港係個大城市。大城市有大城市嘅問題，交通啦，房屋啦，環保啦，等等。上個世紀八十年代起香港搞咗個“清潔香港”運動，成效唔錯。不過，廿年之後嘅香港，環保問題越嚟越突出，空氣污染，垃圾圍城，直接咁影響到香港居民嘅日常生活。特區政府唔係冇諗計冇做嘢，決策者推出三管齊下嘅措施：減廢、堆填、焚化。但係，一嚟，缺乏長期嘅規劃，二嚟，缺乏諮詢民意嘅信心、決心同耐心，唔敢順應主流民意適時推出啲硬招，甚至係辣招。長遠嚟講，噉就弊弊（bei2 bei6）都有咁弊（bei6）。",
+        "pinyin": "",
+        "mandarin": ""
+      }
+    ]
+  },
+  "discussion": []
+}

@@ -1,0 +1,919 @@
+{
+  "id": 3,
+  "code": "lesson-03",
+  "level": "beginner",
+  "title": "打電話",
+  "pinyin": "Da2 din6 wa2",
+  "pages": [31, 43],
+  "teaser": [
+    {
+      "speaker": "",
+      "yue": "唔該你搵張先生聽電話。",
+      "pinyin": "M4goi1 néi5 wen2 Zêng1 xin1sang1 téng1 din6wa2.",
+      "mandarin": ""
+    },
+    {
+      "speaker": "",
+      "yue": "佢啱啱行開咗。",
+      "pinyin": "Kêu5 ngam1ngam1 hang4hoi1zo2.",
+      "mandarin": ""
+    }
+  ],
+  "text": [
+    {
+      "num": 1,
+      "speaker": "",
+      "yue": "喂，呢度係唔係 2707 4250 呀？",
+      "pinyin": "Wei2, ni1dou6 hei6 m4 hei6 yi6-ced1-ling4-ced1-séi3-yi6-ng5-ling4 a3?",
+      "mandarin": "喂，這裏是不是 2707 4250？"
+    },
+    {
+      "num": 2,
+      "speaker": "",
+      "yue": "唔該你搵張先生聽電話。",
+      "pinyin": "M4goi1 néi5 wen2 Zêng1 xin1sang1 téng1 din6wa2.",
+      "mandarin": "勞駕請找張先生聽電話。"
+    },
+    {
+      "num": 3,
+      "speaker": "",
+      "yue": "佢啱啱行開咗。",
+      "pinyin": "Kêu5 ngam1ngam1 hang4hoi1zo2.",
+      "mandarin": "他剛出去了。"
+    },
+    {
+      "num": 4,
+      "speaker": "",
+      "yue": "等一陣你再打嚟啦。",
+      "pinyin": "Deng2 yed1zen6 néi5 zoi3 da2lei4 la1.",
+      "mandarin": "待一會兒你再打來吧。"
+    },
+    {
+      "num": 5,
+      "speaker": "",
+      "yue": "一係你留低個口信畀佢吖。",
+      "pinyin": "Yed1hei6 néi5 leo4dei1 go3 heo2sên3 béi2 kêu5 a1.",
+      "mandarin": "要麼，你留個口信給他吧。"
+    },
+    {
+      "num": 6,
+      "speaker": "",
+      "yue": "你嘅電話係幾多號呀？",
+      "pinyin": "Néi5 gé3 din6wa2 hei6 géi2do1 hou6 a3?",
+      "mandarin": "你的電話是幾號？"
+    },
+    {
+      "num": 7,
+      "speaker": "",
+      "yue": "等佢返嚟，我叫佢畀電話你啦。",
+      "pinyin": "Deng2 kêu5 fan1lei4, ngo5 giu3 kêu5 béi2 din6wa2 néi5 la1.",
+      "mandarin": "等他回來，我叫他給你回電話。"
+    },
+    {
+      "num": 8,
+      "speaker": "",
+      "yue": "對唔住，我哋呢度冇姓張嘅噃。",
+      "pinyin": "Dêu3m4ju6, ngo5déi6 ni1dou6 mou5 xing3 Zêng1 gé3bo3.",
+      "mandarin": "對不起，我們這裏沒有姓張的。"
+    },
+    {
+      "num": 9,
+      "speaker": "",
+      "yue": "你打錯電話喇。",
+      "pinyin": "Néi5 da2co3 din6wa2 la3.",
+      "mandarin": "你撥錯號了。"
+    },
+    {
+      "num": 10,
+      "speaker": "",
+      "yue": "唔好意思，打攪晒。",
+      "pinyin": "M4 hou2 yi3xi3, da2gao2 sai3.",
+      "mandarin": "真抱歉，打擾了。"
+    }
+  ],
+  "keyVocab": [
+    {
+      "word": "搵",
+      "pinyin": "wen2",
+      "mandarin": "找",
+      "note": ""
+    },
+    {
+      "word": "啱啱",
+      "pinyin": "ngam1ngam1",
+      "mandarin": "剛",
+      "note": ""
+    },
+    {
+      "word": "行開咗",
+      "pinyin": "hang4hoi1zo2",
+      "mandarin": "出去了",
+      "note": ""
+    },
+    {
+      "word": "等一陣",
+      "pinyin": "deng2 yed1zen6",
+      "mandarin": "待一會兒",
+      "note": ""
+    },
+    {
+      "word": "一係",
+      "pinyin": "yed1hei6",
+      "mandarin": "要麼",
+      "note": ""
+    },
+    {
+      "word": "留低",
+      "pinyin": "leo4dei1",
+      "mandarin": "留下",
+      "note": ""
+    },
+    {
+      "word": "畀/俾",
+      "pinyin": "béi2",
+      "mandarin": "給",
+      "note": ""
+    },
+    {
+      "word": "幾多",
+      "pinyin": "géi2do1",
+      "mandarin": "多少",
+      "note": ""
+    },
+    {
+      "word": "返嚟",
+      "pinyin": "fan1lei4",
+      "mandarin": "回來",
+      "note": ""
+    },
+    {
+      "word": "對唔住",
+      "pinyin": "dêu3m4ju6",
+      "mandarin": "對不起",
+      "note": ""
+    },
+    {
+      "word": "唔好意思",
+      "pinyin": "m4 hou2 yi3xi3",
+      "mandarin": "真抱歉；不好意思",
+      "note": ""
+    },
+    {
+      "word": "打攪晒",
+      "pinyin": "da2gao2 sai3",
+      "mandarin": "打擾了",
+      "note": ""
+    }
+  ],
+  "extraVocab": [
+    {
+      "word": "零",
+      "pinyin": "ling4",
+      "mandarin": "數目字：0",
+      "examples": []
+    },
+    {
+      "word": "一",
+      "pinyin": "yed1",
+      "mandarin": "數目字：1",
+      "examples": []
+    },
+    {
+      "word": "二",
+      "pinyin": "yi6",
+      "mandarin": "數目字：2",
+      "examples": []
+    },
+    {
+      "word": "三",
+      "pinyin": "sam1",
+      "mandarin": "數目字：3",
+      "examples": []
+    },
+    {
+      "word": "四",
+      "pinyin": "séi3",
+      "mandarin": "數目字：4",
+      "examples": []
+    },
+    {
+      "word": "五",
+      "pinyin": "ng5",
+      "mandarin": "數目字：5",
+      "examples": []
+    },
+    {
+      "word": "六",
+      "pinyin": "lug6",
+      "mandarin": "數目字：6",
+      "examples": []
+    },
+    {
+      "word": "七",
+      "pinyin": "ced1",
+      "mandarin": "數目字：7",
+      "examples": []
+    },
+    {
+      "word": "八",
+      "pinyin": "bad3",
+      "mandarin": "數目字：8",
+      "examples": []
+    },
+    {
+      "word": "九",
+      "pinyin": "geo2",
+      "mandarin": "數目字：9",
+      "examples": []
+    },
+    {
+      "word": "十",
+      "pinyin": "seb6",
+      "mandarin": "數目字：10",
+      "examples": []
+    },
+    {
+      "word": "（二）句子",
+      "pinyin": "",
+      "mandarin": "",
+      "examples": [
+        {
+          "yue": "佢唔喺度，你打佢手機啦。",
+          "pinyin": "Kêu5 m4 hei2 dou6, néi5 da2 kêu5 seo2géi1 la1.",
+          "mandarin": "他不在，你打他的手機吧。"
+        },
+        {
+          "yue": "你有冇佢嘅手機冧巴呀？",
+          "pinyin": "Néi5 yeo5 mou5 kêu5 gé3 seo2géi1 lem1ba2 a3?",
+          "mandarin": "你有他的手機號碼嗎？"
+        },
+        {
+          "yue": "97孖5 83孖4。",
+          "pinyin": "Geo2 ced1 ma1 ng5 bad3 sam1 ma1 séi3.",
+          "mandarin": "9755 8344。"
+        },
+        {
+          "yue": "弊，我手機就嚟冇電。",
+          "pinyin": "Bei6, ngo5 seo2géi1 zeo6lei4 mou5 din6.",
+          "mandarin": "糟了，我手機快沒電了。"
+        },
+        {
+          "yue": "左近 7-11 有電話打。",
+          "pinyin": "Zo2gen2 ced1-seb6yed1 yeo5 din6wa2 da2.",
+          "mandarin": "附近 7-11 便利店有電話可以打。"
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    {
+      "title": "（一）“搵”和“找”",
+      "explanation": "普通話裏的動詞“找”有兩個意思，其中之一是“尋找”；與此義相對的是粵語的“搵”。\n普通話的“找”的第二個意思，是“把超過應收的部分退還”，如：“找錢”。粵語相對此義的說法跟普通話的一樣，也說“找錢（zeo2qin2）”。而“搵錢”，卻不能說成“找錢”。因為粵語中的“搵錢”是指“掙錢”，表示“用勞力或其他手段換取”的意思。",
+      "examples": [
+        {
+          "yue": "搵人",
+          "pinyin": "",
+          "mandarin": "找人"
+        },
+        {
+          "yue": "搵工",
+          "pinyin": "",
+          "mandarin": "找事"
+        },
+        {
+          "yue": "搵嘢食",
+          "pinyin": "",
+          "mandarin": "找東西吃"
+        },
+        {
+          "yue": "搵電話號碼",
+          "pinyin": "",
+          "mandarin": "找電話號碼"
+        }
+      ]
+    },
+    {
+      "title": "（二）“行開咗”不等於“走開了”",
+      "explanation": "粵語慣用語的“行開咗”，不能直譯為普通話的“走開了”。這其實是回答尋人詢問的一種委婉說法，表示“被尋者離開了答話人所在的處所，而無法滿足尋人者求見的要求”。\n粵語“行開咗”一般暗示被尋者不在，但不會離開太久。",
+      "examples": [
+        {
+          "yue": "佢行開咗，你早啲嚟就好嘞（lag3）！",
+          "pinyin": "",
+          "mandarin": "他不在呀，你早點兒來就好了！"
+        },
+        {
+          "yue": "佢行開咗，你等等佢好嗎？",
+          "pinyin": "",
+          "mandarin": "他出去了，你等一等他好嗎？"
+        }
+      ]
+    },
+    {
+      "title": "（三）“一係”",
+      "explanation": "粵語中的“一係”，為表示選擇的關聯詞，基本格式為“一係甲，一係乙”，在普通話裏即為“或者甲，或者乙”，兩者任選其一。\n因應不同的語境，“一係”不一定成對地出現，但選擇的意念基本不變。",
+      "examples": [
+        {
+          "yue": "一係你去，一係我去。",
+          "pinyin": "",
+          "mandarin": "要麼你去，要麼我去。"
+        },
+        {
+          "yue": "你去啦，一係我去嘞。",
+          "pinyin": "",
+          "mandarin": "你去吧，要不然我去。"
+        },
+        {
+          "yue": "你好忙呀（a4），噉，一係我去嘞！",
+          "pinyin": "",
+          "mandarin": "你很忙是吧，那，要麼我去吧！"
+        }
+      ]
+    },
+    {
+      "title": "（四）“留低”",
+      "explanation": "粵語、普通話同樣有動補結構，但充當動詞補語的成分卻大有差別。如：“低”字在普通話裏不能充當補語，而在粵語裏卻可以。",
+      "examples": [
+        {
+          "yue": "寫低",
+          "pinyin": "",
+          "mandarin": "寫下"
+        },
+        {
+          "yue": "記低",
+          "pinyin": "",
+          "mandarin": "記下"
+        },
+        {
+          "yue": "留低",
+          "pinyin": "",
+          "mandarin": "留下"
+        },
+        {
+          "yue": "講低",
+          "pinyin": "",
+          "mandarin": "留言"
+        },
+        {
+          "yue": "錄低",
+          "pinyin": "",
+          "mandarin": "錄下來"
+        }
+      ]
+    },
+    {
+      "title": "（五）“畀”的動詞用法和介詞用法",
+      "explanation": "粵語“畀”大致與普通話的“給”字用法上相似，既有動詞用法，也有介詞用法。\n1. “畀”字的動詞用法：但最常見的是，動詞“畀”運用在雙賓句之中（見本課第五節之“語法講解”）。\n2. “畀”字的介詞用法：引出動作的受惠者。跟普通話的不同，粵語的“畀”字結構不可置於動詞之前。",
+      "examples": [
+        {
+          "yue": "佢唔肯（heng2）畀電話號碼我。",
+          "pinyin": "",
+          "mandarin": "他不肯給我電話號碼（＝說出來、寫出來）。"
+        },
+        {
+          "yue": "點解（gai2）畀佢，唔畀我呀？",
+          "pinyin": "",
+          "mandarin": "為什麼給他不給我？"
+        },
+        {
+          "yue": "王先生打咗個電話畀我。",
+          "pinyin": "",
+          "mandarin": "王先生給我打了個電話。"
+        },
+        {
+          "yue": "李小姐寫低個地址（déi6ji2）畀我。",
+          "pinyin": "",
+          "mandarin": "李小姐寫下了地址給我。"
+        }
+      ]
+    },
+    {
+      "title": "（六）“幾”",
+      "explanation": "粵語副詞中的“幾”用在單音節形容詞前構成疑問詞，及表示詢問程度、數量。",
+      "examples": [
+        {
+          "yue": "貴──（有）幾貴？",
+          "pinyin": "",
+          "mandarin": "（有）多貴？"
+        },
+        {
+          "yue": "忙──（有）幾忙？",
+          "pinyin": "",
+          "mandarin": "（有）多忙？"
+        },
+        {
+          "yue": "好──（有）幾好？",
+          "pinyin": "",
+          "mandarin": "（有）多好？"
+        },
+        {
+          "yue": "肥──（有）幾肥？",
+          "pinyin": "",
+          "mandarin": "（有）多胖（指人）？"
+        },
+        {
+          "yue": "耐──（有）幾耐？",
+          "pinyin": "",
+          "mandarin": "（有）多久？"
+        },
+        {
+          "yue": "多──（有）幾多？",
+          "pinyin": "",
+          "mandarin": "（有）多少？"
+        },
+        {
+          "yue": "你等咗幾耐呀？",
+          "pinyin": "",
+          "mandarin": "你等了多久？"
+        },
+        {
+          "yue": "你要幾多錢呀？",
+          "pinyin": "",
+          "mandarin": "你要多少錢？"
+        },
+        {
+          "yue": "嚟咗幾多個人呀？",
+          "pinyin": "",
+          "mandarin": "來了多少人？"
+        }
+      ]
+    },
+    {
+      "title": "（七）“姓張嘅”",
+      "explanation": "粵語中的“嘅”字短語代替名詞，跟普通話帶“的”之短語代替名詞，在用法上是一樣的。",
+      "examples": [
+        {
+          "yue": "佢係姓王嘅。",
+          "pinyin": "",
+          "mandarin": "他是姓王的。"
+        },
+        {
+          "yue": "啱啱搵你嘅係邊個呀？",
+          "pinyin": "",
+          "mandarin": "剛才找你的是誰？"
+        },
+        {
+          "yue": "我哋有兩個姓李嘅，你搵邊一個呀？",
+          "pinyin": "",
+          "mandarin": "我們有兩個姓李的，你找哪一個？"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "category": "語音",
+      "title": "（一）語音講解：聲調",
+      "content": "聲調表：\n調號 1：調類 陰平、陰入；調值 ˥53, ˥55；例字 分、忽\n調號 2：調類 陰上；調值 ˧˥35；例字 粉\n調號 3：調類 陰去、中入；調值 ˧33；例字 訓、發\n調號 4：調類 陽平；調值 ˨˩21, ˩11；例字 墳\n調號 5：調類 陽上；調值 ˩˧13；例字 憤\n調號 6：調類 陽去、陽入；調值 ˨22；例字 份、佛\n\n1. 說明：\n粵語的聲調有九個，其中凡韻尾為 b, d, g 的，叫“入聲”。粵語的入聲調值有三個，分別與陰平、陰去、陽去相等。因此，就調值而言，粵語的聲調實際只有六類。粵語陰平調有高平（55）和高降（53）兩個調值，高平調與普通話陰平調一樣，高降調有點像普通話的去聲。粵語陰上調與普通話的陽平相同，而陽平與普通話的上聲（半上）近似，比較下例：\n（1）分數（陰平˥55）—— 分（陰平˥55）\n（2）粉（陰上˧˥35）—— 墳（陽平˧˥35）\n（3）墳（陽平˨˩21）—— 粉（上聲˨˩˦214）\n（4）分類（陰平˥53）—— 份（去聲˥˩51）\n粵語的其他幾個調：陰去、陽上、陽去，普通話沒有與他們相近的調值。至於入聲，說普通話的人更難掌握（詳見第四課）。\n\n2. 字例（見例句）：\n（1）陰平（第一聲）：先生 xin1sang1；返工 fan1gung1；開開心心 hoi1hoi1-sem1sem1；輕輕鬆鬆 hing1hing1-sung1sung1\n（2）陰上（第二聲）：小姐 xiu2zé2；點解 dim2gai2；好好睇睇 hou2hou2tei2tei2；搵錢使錢 wen2qin2 sei2qin2\n（3）陰去（第三聲）：聖誕 xing3dan3；放假 fong3ga3；快快趣趣 fai3fai3-cêu3cêu3；富富貴貴 fu3fu3-guei3guei3\n（4）陽平（第四聲）：平時 ping4xi4；唔同 m4tung4；麻麻煩煩 ma4ma4-fan4fan4；吟吟噚噚 ngem4ngem4-cem4cem4\n（5）陽上（第五聲）：永遠 wing5yun5；老友 lou5yeo5；有理無理 yeo5léi5 mou5léi5；你你我我 néi5néi5ngo5ngo5\n（6）陽去（第六聲）：是是但但 xi6xi6-dan6dan6；大大話話 dai6dai6-wa6wa6；上上下下 sêng6sêng6ha6ha6；論論盡盡 lên6lên6-zên6zên6\n\n3. 對比（調值 1–6）：\n- fu1 夫 | fu2 苦 | fu3 富 | fu4 扶 | fu5 婦 | fu6 負\n- yun1 淵 | yun2 阮 | yun3 怨 | yun4 元 | yun5 遠 | yun6 願\n- sam1 三 | geo2 九 | séi3 四 | ling4 零 | ng5 五 | yi6 二\n- gua1 瓜 | guo2 果 | coi3 菜 | wo4 禾 | mei5 米 | dou6 稻\n- gei1 雞 | geo2 狗 | tou3 兔 | ngeo4 牛 | ma5 馬 | zêng6 象\n\n4. 發音練習：\n（1）課文詞語：唔4該1；我5你5佢5；對3唔4住6；口2信3\n（2）補充練習：\n❶ 你5我5兩5個3，夠3晒3老5友5。\n❷ 入6試3場4考2完4歷6史2，再3去3街1市5買5包1豆6豉6。\n❸ 香1港2、九2龍4、新1界3、大6嶼4山1。",
+      "examples": [
+        {
+          "yue": "先生",
+          "pinyin": "xin1sang1",
+          "mandarin": ""
+        },
+        {
+          "yue": "返工",
+          "pinyin": "fan1gung1",
+          "mandarin": ""
+        },
+        {
+          "yue": "開開心心",
+          "pinyin": "hoi1hoi1-sem1sem1",
+          "mandarin": ""
+        },
+        {
+          "yue": "輕輕鬆鬆",
+          "pinyin": "hing1hing1-sung1sung1",
+          "mandarin": ""
+        },
+        {
+          "yue": "小姐",
+          "pinyin": "xiu2zé2",
+          "mandarin": ""
+        },
+        {
+          "yue": "點解",
+          "pinyin": "dim2gai2",
+          "mandarin": ""
+        },
+        {
+          "yue": "好好睇睇",
+          "pinyin": "hou2hou2tei2tei2",
+          "mandarin": ""
+        },
+        {
+          "yue": "搵錢使錢",
+          "pinyin": "wen2qin2 sei2qin2",
+          "mandarin": ""
+        },
+        {
+          "yue": "聖誕",
+          "pinyin": "xing3dan3",
+          "mandarin": ""
+        },
+        {
+          "yue": "放假",
+          "pinyin": "fong3ga3",
+          "mandarin": ""
+        },
+        {
+          "yue": "快快趣趣",
+          "pinyin": "fai3fai3-cêu3cêu3",
+          "mandarin": ""
+        },
+        {
+          "yue": "富富貴貴",
+          "pinyin": "fu3fu3-guei3guei3",
+          "mandarin": ""
+        },
+        {
+          "yue": "平時",
+          "pinyin": "ping4xi4",
+          "mandarin": ""
+        },
+        {
+          "yue": "唔同",
+          "pinyin": "m4tung4",
+          "mandarin": ""
+        },
+        {
+          "yue": "麻麻煩煩",
+          "pinyin": "ma4ma4-fan4fan4",
+          "mandarin": ""
+        },
+        {
+          "yue": "吟吟噚噚",
+          "pinyin": "ngem4ngem4-cem4cem4",
+          "mandarin": ""
+        },
+        {
+          "yue": "永遠",
+          "pinyin": "wing5yun5",
+          "mandarin": ""
+        },
+        {
+          "yue": "老友",
+          "pinyin": "lou5yeo5",
+          "mandarin": ""
+        },
+        {
+          "yue": "有理無理",
+          "pinyin": "yeo5léi5 mou5léi5",
+          "mandarin": ""
+        },
+        {
+          "yue": "你你我我",
+          "pinyin": "néi5néi5ngo5ngo5",
+          "mandarin": ""
+        },
+        {
+          "yue": "是是但但",
+          "pinyin": "xi6xi6-dan6dan6",
+          "mandarin": ""
+        },
+        {
+          "yue": "大大話話",
+          "pinyin": "dai6dai6-wa6wa6",
+          "mandarin": ""
+        },
+        {
+          "yue": "上上下下",
+          "pinyin": "sêng6sêng6ha6ha6",
+          "mandarin": ""
+        },
+        {
+          "yue": "論論盡盡",
+          "pinyin": "lên6lên6-zên6zên6",
+          "mandarin": ""
+        },
+        {
+          "yue": "唔該",
+          "pinyin": "m4goi1",
+          "mandarin": ""
+        },
+        {
+          "yue": "我你佢",
+          "pinyin": "ngo5 néi5 kêu5",
+          "mandarin": ""
+        },
+        {
+          "yue": "對唔住",
+          "pinyin": "dêu3m4ju6",
+          "mandarin": ""
+        },
+        {
+          "yue": "口信",
+          "pinyin": "heo2sên3",
+          "mandarin": ""
+        },
+        {
+          "yue": "你5我5兩5個3，夠3晒3老5友5。",
+          "pinyin": "",
+          "mandarin": ""
+        },
+        {
+          "yue": "入6試3場4考2完4歷6史2，再3去3街1市5買5包1豆6豉6。",
+          "pinyin": "",
+          "mandarin": ""
+        },
+        {
+          "yue": "香1港2、九2龍4、新1界3、大6嶼4山1。",
+          "pinyin": "",
+          "mandarin": ""
+        }
+      ]
+    },
+    {
+      "category": "語法",
+      "title": "（二）語法講解：雙賓語句",
+      "content": "表示給予意義的動詞用作述語時，常帶雙賓語。一個可叫做“事物賓語”，指所給的事物；另一個可叫做“人稱賓語”，指接受者。因為接受者多半是人，這裏我們僅限於介紹粵語以“畀”字為中心，而普通話以“給”字為中心的雙賓結構的比較，在普通話裏雙賓的排列順序是固定的。如：給我一本書。\n當中，“我”（人稱賓語）是接受者，“書”（事物賓語）是所給的事物，那就是說，在普通話以“給”字為中心的雙賓結構中，接受者在先，所給予的事物在後，而在粵語裏，這個先後順序則通常是倒過來的。",
+      "examples": [
+        {
+          "yue": "我啱啱畀電話佢。",
+          "pinyin": "",
+          "mandarin": "我剛剛給他電話。"
+        },
+        {
+          "yue": "畀啲錢我。",
+          "pinyin": "",
+          "mandarin": "給我點錢。"
+        },
+        {
+          "yue": "畀佢嘅咭片我。",
+          "pinyin": "",
+          "mandarin": "把他的名片給我。"
+        }
+      ]
+    },
+    {
+      "category": "粵語趣談",
+      "title": "（三）粵語趣談 1. 冧巴（lem1ba2）",
+      "content": "香港話中有大量音譯的英借詞，已完全進入社會語言。冧巴源自英語的 number（號碼），就是其中之一。例如：“八”呢個冧巴我鍾意（“八”這個號碼我喜歡）。注意，廣州話的用法略有不同，說成：“八”呢個冧。不用“巴”。",
+      "examples": [
+        {
+          "yue": "“八”呢個冧巴我鍾意",
+          "pinyin": "",
+          "mandarin": "“八”這個號碼我喜歡"
+        }
+      ]
+    },
+    {
+      "category": "粵語趣談",
+      "title": "（三）粵語趣談 2. 孖（ma1）",
+      "content": "香港人什麼都講求快，連相同的雙位數字都習慣用“孖”來表示，如：11 會說成“孖 1”，22 會說成“孖 2”，如此類推。大家的耳朵要盡快習慣。",
+      "examples": []
+    }
+  ],
+  "functions": [],
+  "exercises": [
+    {
+      "sectionTitle": "（一）試根據下列各組粵語注音，正確指出所屬詞語。",
+      "instruction": "試根據下列各組粵語注音，正確指出所屬詞語。",
+      "type": "pinyin",
+      "items": [
+        {
+          "prompt": "（1）léi5yeo4",
+          "pinyin": "léi5yeo4",
+          "answer": ""
+        },
+        {
+          "prompt": "（2）yeo1seo3",
+          "pinyin": "yeo1seo3",
+          "answer": ""
+        },
+        {
+          "prompt": "（3）yi3ji3",
+          "pinyin": "yi3ji3",
+          "answer": ""
+        },
+        {
+          "prompt": "（4）lei6yeo5",
+          "pinyin": "lei6yeo5",
+          "answer": ""
+        },
+        {
+          "prompt": "（5）yeo6seo2",
+          "pinyin": "yeo6seo2",
+          "answer": ""
+        },
+        {
+          "prompt": "（6）yi1ji6",
+          "pinyin": "yi1ji6",
+          "answer": ""
+        }
+      ],
+      "dialogues": []
+    },
+    {
+      "sectionTitle": "（二）先正確讀出下列詞句，然後把各字的聲調值填入括號中。",
+      "instruction": "先正確讀出下列詞句，然後把各字的聲調值填入括號中。如：放（fong3），聲調值為 3。",
+      "type": "pinyin",
+      "items": [
+        {
+          "prompt": "（1）我住喺紅磡。（ ）（ ）",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "（2）普 通話、廣 州話、香 港話 （ ）（ ） （ ）（ ） （ ）（ ）",
+          "pinyin": "",
+          "answer": ""
+        }
+      ],
+      "dialogues": []
+    },
+    {
+      "sectionTitle": "（三）辨音練習",
+      "instruction": "注意下列各組字不同的聲調。市5──是6 境2──敬3 導6──倒2 雌1──慈4",
+      "type": "pinyin",
+      "items": [
+        {
+          "prompt": "（1）市 xi5：街市、城市",
+          "pinyin": "xi5",
+          "answer": ""
+        },
+        {
+          "prompt": "（2）境 ging2：環境、出境",
+          "pinyin": "ging2",
+          "answer": ""
+        },
+        {
+          "prompt": "（3）導 dou6：導遊、報導",
+          "pinyin": "dou6",
+          "answer": ""
+        },
+        {
+          "prompt": "（4）雌 qi1：雌雄、雌性",
+          "pinyin": "qi1",
+          "answer": ""
+        }
+      ],
+      "dialogues": []
+    },
+    {
+      "sectionTitle": "（四）對譯練習",
+      "instruction": "用粵語說出下面的句子。",
+      "type": "translate",
+      "items": [
+        {
+          "prompt": "（1）王先生是不是在你們那裏？",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "（2）他剛剛給我打了個電話。",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "（3）從這裏到灣仔要多長時間？",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "（4）這封信是給誰的。",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "（5）不是他的，是張先生的。",
+          "pinyin": "",
+          "answer": ""
+        }
+      ],
+      "dialogues": []
+    },
+    {
+      "sectionTitle": "（五）實況問答練習",
+      "instruction": "",
+      "type": "qa",
+      "items": [
+        {
+          "prompt": "（1）呢度係邊度呀？",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "（2）佢喺唔喺嗰度呀？",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "（3）你哋嗰度有幾多個人呀？",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "（4）你哋嗰度忙唔忙呀？",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "（5）佢哋嗰度嘅電話係幾多號呀？",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "（6）請問你係唔係李先生呀？",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "（7）你哋係唔係喺灣仔做嘢呀？",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "（8）張小姐係唔係你嘅朋友呀？",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "（9）係唔係佢介紹吳小姐嚟你哋公司做嘢呀？",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "（10）打電話要等幾耐呀？",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "（11）佢哋兩個識咗幾耐呀？",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "（12）張先生幾多歲呀？",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "（13）呢度嘅電話係幾多號呀？",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "（14）啲嘢買咗幾多錢呀？",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "（15）打電話畀邊個呀？",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "（16）呢本書畀邊個呀？（畀______，唔係畀______。）",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "（17）呢本係邊個嘅書呀？（係______。）",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "（18）呢個係唔係佢嘅電話號碼呀？（唔係______，係______。）",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "（19）呢封信係邊個㗎？",
+          "pinyin": "",
+          "answer": ""
+        },
+        {
+          "prompt": "（20）啱啱搵你嘅係邊個呀？",
+          "pinyin": "",
+          "answer": ""
+        }
+      ],
+      "dialogues": []
+    }
+  ],
+  "yueChars": [
+    {
+      "char": "搵",
+      "pinyin": "wen2",
+      "meaning": "找",
+      "examples": "搵邊個？（找誰？）／搵乜嘢？（找什麼？）／搵到（找到）／搵唔到（找不到）"
+    },
+    {
+      "char": "啱",
+      "pinyin": "ngam1",
+      "meaning": "對；剛",
+      "examples": "啱（對）／唔啱（不對）／啱唔啱？（對不對？）／啱啱（剛剛）"
+    }
+  ],
+  "reading": {
+    "title": "短文朗讀",
+    "paragraphs": [
+      {
+        "yue": "呢度係唔係九龍（Geo2lung4）27984250呀？係。我哋呢度有兩位姓李嘅，你要搵邊一位？哦，李晨先生呀（a4）？請你等一等，我叫佢嘅秘書（béi3xu1）嚟聽你嘅電話。我係吳小姐，李晨先生啱啱行開咗。佢三點鐘（zung1）返嚟，到時你再打嚟啦。好嘅，等我記低你嘅口信，請講啦。",
+        "pinyin": "",
+        "mandarin": ""
+      }
+    ]
+  },
+  "discussion": []
+}
