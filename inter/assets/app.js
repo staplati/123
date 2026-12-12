@@ -139,7 +139,7 @@
   function applyBodyAndLang() {
     const html = document.documentElement;
     html.lang = state.script === "hans" ? "zh-Hans" : "zh-Hant";
-    document.title = tStr("國際經濟學｜Krugman · Obstfeld · Melitz");
+    document.title = tStr("國際經濟學");
 
     document.body.classList.remove("part-1", "part-2", "part-3", "part-4");
     if (state.activeView !== "overview") {
@@ -167,7 +167,7 @@
             <span class="brand-mark">IE</span>
             <span>
               <span class="brand-title">國際經濟學</span>
-              <span class="brand-sub">Krugman · Obstfeld · Melitz · 全 22 章互動精解</span>
+              <span class="brand-sub">Krugman · Obstfeld · Melitz</span>
             </span>
           </button>
         </div>
