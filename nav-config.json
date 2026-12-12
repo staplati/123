@@ -1,18 +1,17 @@
 {
   "ignore": [
-    ""
+    "whatignore/",
+    "whatignore/a.html"
   ],
   "overrides": {
-    "tools/calc.html": {
+    "whatignore/a.html": {
       "title": "",
+      "url": "",
       "desc": ""
     }
   },
   "extraLinks": [
     {
-      "title": "",
-      "url": "",
-      "desc": ""
     }
   ]
 }
