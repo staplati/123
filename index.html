@@ -226,8 +226,8 @@
 
   <div class="container">
     <header>
-      <h1>页面导航</h1>
-      <button type="button" class="bg-btn" id="switchBgBtn">换壁纸</button>
+      <h1>吃飯</h1>
+      <button type="button" class="bg-btn" id="switchBgBtn">⟳</button>
     </header>
     <main id="app" class="grid"></main>
   </div>
@@ -242,7 +242,7 @@
       if (isLoadingBg) return;
       isLoadingBg = true;
       switchBgBtn.disabled = true;
-      switchBgBtn.textContent = "加载中...";
+      switchBgBtn.textContent = "Loading...";
 
       const nextLayer = 1 - activeLayer;
       const nextImg = bgLayers[nextLayer];
@@ -257,13 +257,13 @@
         activeLayer = nextLayer;
         isLoadingBg = false;
         switchBgBtn.disabled = false;
-        switchBgBtn.textContent = "换壁纸";
+        switchBgBtn.textContent = "⟳";
       };
 
       nextImg.onerror = () => {
         isLoadingBg = false;
         switchBgBtn.disabled = false;
-        switchBgBtn.textContent = "换壁纸";
+        switchBgBtn.textContent = "⟳";
       };
 
       nextImg.src = url;
