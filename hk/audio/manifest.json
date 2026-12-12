@@ -1,0 +1,10 @@
+{
+  "model_id": "doubao-seed-tts-3.0",
+  "voice_id": "multi_female_cantonesefemalevoicedb_4_v3_uranus_bigtts",
+  "language_code": "yue",
+  "total_unique_clips": 2604,
+  "downloaded_valid_clips": 2604,
+  "total_raw_mappings": 3003,
+  "total_audio_bytes": 55610172,
+  "failed_count": 0
+}
