@@ -130,7 +130,7 @@
   function applyThemeAndBody() {
     const html = document.documentElement;
     html.lang = state.script === "hans" ? "zh-Hans" : "zh-Hant";
-    document.title = tStr("總體經濟學視覺化系統學習指南｜Charles I. Jones Macroeconomics");
+    document.title = tStr("總體經濟學｜Jones");
 
     document.body.classList.remove("part-1", "part-2", "part-3", "part-4");
     if (state.activeView !== "overview") {
@@ -157,7 +157,7 @@
           <button class="brand-btn" id="btn-brand">
             <span class="brand-mark">M</span>
             <span>
-              <span class="brand-title">總體經濟學視覺化學習系統</span>
+              <span class="brand-title">總體經濟學</span>
               <span class="brand-sub">Charles I. Jones · 全 21 章互動精解</span>
             </span>
           </button>
