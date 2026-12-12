@@ -1,19 +1,18 @@
 {
   "ignore": [
-    "",
     ""
   ],
   "overrides": {
     "tools/calc.html": {
       "title": "",
-      "desc": "",
+      "desc": ""
     }
   },
   "extraLinks": [
     {
       "title": "",
       "url": "",
-      "desc": "",
+      "desc": ""
     }
   ]
 }
