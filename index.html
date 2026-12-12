@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>吃飯</title>
+  <title>AI的流水线快餐</title>
   <style>
     :root {
       --bg: #fafafa;
@@ -226,7 +226,7 @@
 
   <div class="container">
     <header>
-      <h1>吃飯</h1>
+      <h1>AI的流水线快餐</h1>
       <button type="button" class="bg-btn" id="switchBgBtn">⟳</button>
     </header>
     <main id="app" class="grid"></main>
@@ -242,7 +242,7 @@
       if (isLoadingBg) return;
       isLoadingBg = true;
       switchBgBtn.disabled = true;
-      switchBgBtn.textContent = "Loading...";
+      switchBgBtn.textContent = "...";
 
       const nextLayer = 1 - activeLayer;
       const nextImg = bgLayers[nextLayer];
